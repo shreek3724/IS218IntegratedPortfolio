@@ -60,7 +60,7 @@ import './.vitepress/theme/projects.css'
 
   <section class="project-preview">
     <h3>Game Preview</h3>
-    <img :src="withBase('/game-preview.png')" alt="Golden Valley restoration game showing a selected painting cell, treatment notes, tool choices, and solvent mixture controls" width="1552" height="1432" loading="lazy">
+    <img :src="withBase('/integrated-game-preview.png')" alt="Golden Valley restoration game showing a selected painting cell, treatment notes, tool choices, and solvent mixture controls" width="1552" height="1432" loading="lazy">
   </section>
 </section>
 
