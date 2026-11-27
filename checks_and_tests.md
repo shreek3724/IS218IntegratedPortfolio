@@ -22,3 +22,12 @@ The full phone, zoom, visual comparison, and published link checks in the build 
 | 2026-11-27 | Homepage links and keyboard focus | Chromium, local production preview | Passed. Tab reached all five homepage actions with visible focus. Enter opened the intended route or section. No browser errors or failed requests. |
 
 Physical phone and full site accessibility checks remain scheduled for the completed portfolio.
+
+## Phase 3
+
+| Date | Check | Environment | Result |
+| --- | --- | --- | --- |
+| 2026-11-27 | Production build and project content | macOS, Node.js 22, Chromium | Passed. Both case studies preserve the source card text and attribution. The individual Honest Status uses the approved wording. The game preview loaded with its original alternative text. |
+| 2026-11-27 | Projects visual review and reflow | Chromium at 1440, 390, and 320 CSS pixels | Passed. Desktop screenshot reviewed against the Projects mockup. Cards and evidence panels stacked on narrow screens without horizontal overflow. |
+| 2026-11-27 | Keyboard navigation | Chromium, local production preview | Passed. Tab and Shift+Tab reached the jump buttons with visible focus. Enter moved focus to each case-study heading and Tab continued to its evidence links. |
+| 2026-11-27 | Project evidence destinations | HTTPS and Chromium | Passed. All six original URLs returned HTTP 200 and were preserved in the built page. The pending group demo remained plain text. |
