@@ -48,7 +48,7 @@ import './.vitepress/theme/projects.css'
       <h3>Check it Out</h3>
       <div class="project-status">
         <h4>Honest Status</h4>
-        <p>The integrated build is complete. Try the game using the link below.</p>
+        <p>The integrated build is complete. See the Game Preview below or select Try the Game to play.</p>
       </div>
     </div>
     <dl class="project-evidence-list">
@@ -60,8 +60,7 @@ import './.vitepress/theme/projects.css'
 
   <section class="project-preview">
     <h3>Game Preview</h3>
-    <p>Screenshot from an earlier build.</p>
-    <img :src="withBase('/game-preview.png')" alt="Golden Valley mid-gameplay with one canvas cell cleared and the solvent mixture ready" width="2002" height="1476" loading="lazy">
+    <img :src="withBase('/game-preview.png')" alt="Golden Valley restoration game showing a selected painting cell, treatment notes, tool choices, and solvent mixture controls" width="1552" height="1432" loading="lazy">
   </section>
 </section>
 

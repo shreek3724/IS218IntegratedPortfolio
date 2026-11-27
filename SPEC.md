@@ -49,7 +49,7 @@ Highlight About Me on the homepage, Projects on the Projects page, and Contact o
 | **Art Conservation & Restoration Experience** | Keep the attribution, **What It Is**, **Built So Far**, **Learning**, **Honest Status**, and **Game Preview**. Carry over the [integrated repository](https://github.com/shreek3724/IS218IntegratedGame), [Try the Game](https://shreek3724.github.io/IS218IntegratedGame/), [Test Results](https://github.com/shreek3724/IS218IntegratedGame/blob/main/TEST-RESULTS.md), and [GitHub Actions run](https://github.com/shreek3724/IS218IntegratedGame/actions/runs/46049339309). |
 | **Bench & Bolt · Repair Inquiry Queue** | Keep the attribution, **Summary**, **My Responsibilities**, **Teammate Responsibilities**, and **Honest Status**. Preserve Shree's coordinator queue role, Ann (Anya)'s intake role, and Dhruvi's SQLite storage role as described in the original. Carry over the [repository](https://github.com/apink634/is218-bench-bolt), [checks](https://github.com/apink634/is218-bench-bolt/actions/runs/44225587827), and the original pending demo text. |
 
-Shree confirmed the integrated build is complete. Link to the integrated build and use its screenshot for **Game Preview** once the replacement file is available. Keep tasks listed under group responsibilities distinct from work confirmed complete.
+Shree confirmed the integrated build is complete. Link to the integrated build and use the supplied integrated-build screenshot for **Game Preview**. Keep tasks listed under group responsibilities distinct from work confirmed complete.
 
 ## Contact & Resume
 
