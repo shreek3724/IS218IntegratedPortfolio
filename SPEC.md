@@ -46,10 +46,10 @@ Highlight About Me on the homepage, Projects on the Projects page, and Contact o
 
 | Case study | Sections and evidence to carry over |
 | --- | --- |
-| **Art Conservation & Restoration Experience** | Keep the attribution, **What It Is**, **Built So Far**, **Learning**, **Honest Status**, and **Game Preview**. Carry over the [repository](https://github.com/shreek3724/IS218CreativeGameSlice2), [playable demo](https://shreek3724.github.io/IS218CreativeGameSlice2/), [checks job](https://github.com/shreek3724/IS218CreativeGameSlice2/actions/runs/44396434131/job/135127455493), and [workflow run](https://github.com/shreek3724/IS218CreativeGameSlice2/actions/runs/44396434131). |
+| **Art Conservation & Restoration Experience** | Keep the attribution, **What It Is**, **Built So Far**, **Learning**, **Honest Status**, and **Game Preview**. Carry over the [integrated repository](https://github.com/shreek3724/IS218IntegratedGame), [Try the Game](https://shreek3724.github.io/IS218IntegratedGame/), [Test Results](https://github.com/shreek3724/IS218IntegratedGame/blob/main/TEST-RESULTS.md), and [GitHub Actions run](https://github.com/shreek3724/IS218IntegratedGame/actions/runs/46049339309). |
 | **Bench & Bolt · Repair Inquiry Queue** | Keep the attribution, **Summary**, **My Responsibilities**, **Teammate Responsibilities**, and **Honest Status**. Preserve Shree's coordinator queue role, Ann (Anya)'s intake role, and Dhruvi's SQLite storage role as described in the original. Carry over the [repository](https://github.com/apink634/is218-bench-bolt), [checks](https://github.com/apink634/is218-bench-bolt/actions/runs/44225587827), and the original pending demo text. |
 
-Shree approved the individual **Honest Status** wording: “The first slice is in planning. The next step is to build it.” Preserve the existing demo link and identify it as the demo from the original portfolio. Keep tasks listed under group responsibilities distinct from work confirmed complete.
+Shree confirmed the integrated build is complete. Link to the integrated build and use its screenshot for **Game Preview** once the replacement file is available. Keep tasks listed under group responsibilities distinct from work confirmed complete.
 
 ## Contact & Resume
 

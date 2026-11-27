@@ -48,18 +48,19 @@ import './.vitepress/theme/projects.css'
       <h3>Check it Out</h3>
       <div class="project-status">
         <h4>Honest Status</h4>
-        <p>The first slice is in planning. The next step is to build it.</p>
+        <p>The integrated build is complete. Try the game using the link below.</p>
       </div>
     </div>
     <dl class="project-evidence-list">
-      <div><dt>GitHub Repo</dt><dd><a href="https://github.com/shreek3724/IS218CreativeGameSlice2">Art restoration repository</a></dd></div>
-      <div><dt>Working First Slice Demo</dt><dd><a href="https://shreek3724.github.io/IS218CreativeGameSlice2/">Demo from the original portfolio</a></dd></div>
-      <div><dt>Checks &amp; Tests</dt><dd><a href="https://github.com/shreek3724/IS218CreativeGameSlice2/actions/runs/44396434131/job/135127455493">Art restoration check job</a><a href="https://github.com/shreek3724/IS218CreativeGameSlice2/actions/runs/44396434131">Art restoration workflow run</a></dd></div>
+      <div><dt>GitHub Repo</dt><dd><a href="https://github.com/shreek3724/IS218IntegratedGame">Art restoration repository</a></dd></div>
+      <div><dt>Playable Demo</dt><dd><a href="https://shreek3724.github.io/IS218IntegratedGame/">Try the Game</a></dd></div>
+      <div><dt>Checks &amp; Tests</dt><dd><a href="https://github.com/shreek3724/IS218IntegratedGame/blob/main/TEST-RESULTS.md">Test Results</a><a href="https://github.com/shreek3724/IS218IntegratedGame/actions/runs/46049339309">GitHub Actions Run</a></dd></div>
     </dl>
   </section>
 
   <section class="project-preview">
     <h3>Game Preview</h3>
+    <p>Screenshot from an earlier build.</p>
     <img :src="withBase('/game-preview.png')" alt="Golden Valley mid-gameplay with one canvas cell cleared and the solvent mixture ready" width="2002" height="1476" loading="lazy">
   </section>
 </section>
