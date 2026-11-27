@@ -54,8 +54,8 @@ Shree confirmed the integrated build is complete. Link to the integrated build a
 ## Contact & Resume
 
 1. Match the left-aligned hero, pale music note, and divider. Put the résumé section first, with the lavender name band and PDF action above the white card body.
-2. Use the supplied Shree K résumé PDF as the source for the public résumé text and section headings. Use the narrower desktop column for education, certificates, and skills and the wider column for experience, volunteer and extracurricular involvement, and awards and achievements. Allow the card to extend for the complete content. Use a **Request Portfolio PDF** link that opens an email to `sk3724@njit.edu` with the subject **Portfolio PDF Request**. Keep the source PDF outside the deployed site.
-3. Put **Contact & Links** on the left and four linked rows on the right, with labels, short destination text, dividers, and arrows. The rows link to the [personal GitHub](https://github.com/shreek3724), [LinkedIn](https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/), [original portfolio repository](https://github.com/shreek3724/IS218-Portfolio), and `mailto:sk3724@njit.edu`.
+2. Use the supplied Shree K résumé PDF as the source for the public résumé. Summarize Experience while preserving the roles and dates. Use the narrower desktop column for education, certificates, and skills and the wider column for experience, volunteer and extracurricular involvement, and awards and achievements. Allow the card to extend for the complete content. Use a **Request Portfolio PDF** link that opens an email to `sk3724@njit.edu` with the subject **Portfolio PDF Request**. Keep the source PDF outside the deployed site.
+3. Put **Contact & Links** on the left and four linked rows on the right, with labels, short destination text, dividers, and arrows. The rows link to the [personal GitHub](https://github.com/shreek3724), [LinkedIn](https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/), [integrated portfolio repository](https://github.com/shreek3724/IS218IntegratedPortfolio), and `mailto:sk3724@njit.edu`.
 
 ## Responsive behavior
 

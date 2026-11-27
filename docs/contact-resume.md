@@ -76,30 +76,29 @@ Bachelors of Science in Human-Computer Interaction | Minor in Industrial Design 
 
 September 1, 2026 - Present & May 22, 2025 - May 7, 2026
 
-- Designing & developing UX/UI prototypes, cross-platform design systems, and branding kits. Collaborated with technical & marketing teams to design customer experiences, wireframes, and product flows for developed applications and the official website.
-- Designed one of the first official EVBuddy websites, currently updating throughout development, and the EVBuddy App, Charger 2.0 Product Line, and Vehicle-to-Vehicle web interfaces & flows, home systems and more, currently in development.
+- Designed UX/UI prototypes, design systems, and branding kits with technical and marketing teams.
+- Designed customer experiences for the EVBuddy website, app, Charger 2.0, and vehicle-to-vehicle interfaces.
 
 #### Digital & Client Experience Design Intern - TIAA
 
 June 1, 2026 - August 7, 2026
 
-- Designed & prototyped a proactive, trust building AI educational platform in multiple variations for clients & participants, managing stake holder and user needs, research, and resources in an end to end process.
-- Won People’s Choice in the 2026 AI Hackathon, creating a user friendly AI tool with a team to help new users navigate their site and portfolios during initial interactions, onboarding & encouraging retention.
+- Designed and prototyped an AI education platform for clients and participants.
+- Won the 2026 AI Hackathon People’s Choice Award with a team-built AI onboarding tool.
 
 #### Undergraduate Sustainability Research Assistant - NJIT
 
 September 2024 - January 13, 2026
 
-- Fall 2024 URI research in Electrocatalytic Membrane Technology to Transform Nitrate Pollution into Ammonium Salt Products
-- Researching methods, concentration and impacts of PFAS & Environmental Water Quality Efforts through chemical processes & USDA related experiments, product development & studies.
+- Studied how electrocatalytic membranes can convert nitrate pollution into ammonium salts.
+- Researched PFAS and water quality through USDA-related experiments.
 
 #### Product Design Intern - Riogen.inc
 
 January 2023 - August 2024
 
-- Designing new products & interactions with OnShape CAD software & traditional mediums.
-- Researching catalyst product sciences and manufacturing with the guidance of experts.
-- Collaborating with others to create new products, presenting work & forming design reports.
+- Designed products using Onshape and physical materials.
+- Researched catalyst manufacturing and presented design work with the team.
 
 ### Volunteer Experience & Extracurricular Involvement
 
@@ -176,7 +175,7 @@ September 2024 - May 2025
   <ul class="contact-rows">
     <li><a href="https://github.com/shreek3724"><strong>GitHub Profile</strong><span>github.com</span><span aria-hidden="true">→</span></a></li>
     <li><a href="https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/"><strong>LinkedIn</strong><span>linkedin.com</span><span aria-hidden="true">→</span></a></li>
-    <li><a href="https://github.com/shreek3724/IS218-Portfolio"><strong>Portfolio Repository</strong><span>View the build</span><span aria-hidden="true">→</span></a></li>
+    <li><a href="https://github.com/shreek3724/IS218IntegratedPortfolio"><strong>Portfolio Repository</strong><span>View the build</span><span aria-hidden="true">→</span></a></li>
     <li><a href="mailto:sk3724@njit.edu"><strong>Contact Email</strong><span>sk3724@njit.edu</span><span aria-hidden="true">→</span></a></li>
   </ul>
 </section>
