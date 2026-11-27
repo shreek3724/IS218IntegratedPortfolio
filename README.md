@@ -1,7 +1,7 @@
 # IS218 Integrated Portfolio
 
 - [Build specification](SPEC.md)
-- [Portfolio website](https://shreek3724.github.io/IS218IntegratedPortfolio/) (planned GitHub Pages URL)
+- [Portfolio website](https://shreek3724.github.io/IS218IntegratedPortfolio/)
 - [Project record](https://github.com/shreek3724/IS218-003-Review-1-Plan-Portfolio/blob/main/project_record.md)
 
 ## Run locally
