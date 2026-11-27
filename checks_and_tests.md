@@ -11,3 +11,14 @@
 | 2026-11-27 | Published Phase 1 smoke test | GitHub Pages and Chromium | Passed. All three routes, fragments, keyboard navigation, and reflow at 1440, 390, and 320 CSS pixels worked on the deployed site. |
 
 The full phone, zoom, visual comparison, and published link checks in the build spec are pending for the completed portfolio.
+
+## Phase 2
+
+| Date | Check | Environment | Result |
+| --- | --- | --- | --- |
+| 2026-11-27 | Production build and original copy | macOS, Node.js 22, Chromium | Passed. VitePress built successfully. The three headings and paragraphs matched the original portfolio. |
+| 2026-11-27 | Homepage visual review and reflow | Chromium at 1440, 390, and 320 CSS pixels | Passed. Desktop screenshot reviewed against the About Me mockup. Cards stacked at narrow widths without horizontal overflow. |
+| 2026-11-27 | Homepage text contrast | CSS palette calculation | Passed. Checked body, accent, and action text combinations ranged from 6.07:1 to 16.14:1. |
+| 2026-11-27 | Homepage links and keyboard focus | Chromium, local production preview | Passed. Tab reached all five homepage actions with visible focus. Enter opened the intended route or section. No browser errors or failed requests. |
+
+Physical phone and full site accessibility checks remain scheduled for the completed portfolio.
