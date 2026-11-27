@@ -30,7 +30,7 @@ import './.vitepress/theme/projects.css'
     </section>
     <section class="project-card">
       <h3>Built So Far</h3>
-      <p>So far, the first working demo, or "slice," is in progress. The game plans have been made, including its UI, the data flow, game logic, and standard gameplay loop, among others.</p>
+      <p>The first-slice plans covered the UI, data flow, game logic, and standard gameplay loop. The integrated build is complete.</p>
     </section>
     <section class="project-card">
       <h3>Learning</h3>

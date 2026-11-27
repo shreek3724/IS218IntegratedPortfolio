@@ -40,3 +40,13 @@ Physical phone and full site accessibility checks remain scheduled for the compl
 | 2026-11-27 | Contact & Resume visual review and reflow | Chromium at 1440, 720, 390, and 320 CSS pixels | Passed. Reviewed the desktop layout against the mockup. The résumé and contact columns stacked without horizontal overflow. |
 | 2026-11-27 | Keyboard navigation and email links | Chromium, local production preview | Passed. Contact and Resume jumps focused the correct headings. Tab reached the request and contact links with visible focus. Enter on the request link targeted `sk3724@njit.edu` with the subject “Portfolio PDF Request.” Enter on the contact link targeted the same address without a subject. |
 | 2026-11-27 | External contact links | HTTPS and Chromium | Both GitHub URLs returned HTTP 200. The LinkedIn link matches the supplied profile URL. LinkedIn returned HTTP 999 to the automated request, so destination availability remains unverified. |
+
+## Phase 5 — Final verification
+
+| Date | Check | Environment | Result |
+| --- | --- | --- | --- |
+| 2026-11-27 | Production build and content review | Node.js 22, VitePress | Passed. Updated the art restoration **Built So Far** text to match the completed integrated build. The shipped preview has descriptive alternative text. |
+| 2026-11-27 | Responsive layout and touch navigation | Live site, Chromium at 1440, 720, 390, and 320 CSS pixels, plus iPhone 13 emulation | Passed. All three routes fit without horizontal overflow. Tapping the homepage shortcut, case-study jump, and Contact link reached the intended destinations. A physical phone was unavailable. |
+| 2026-11-27 | Browser zoom | Live site, Chrome for Testing at 200% | Passed. All three pages reflowed without horizontal overflow at 200% browser zoom. |
+| 2026-11-27 | Keyboard and accessibility | Live site, Chromium and axe-core | Passed. All visible controls were reachable with visible keyboard focus. Checked heading and landmark structure, skip link, case-study and contact jumps, and the game image description. The automated WCAG 2.0 and 2.1 A/AA scan reported zero violations on all three pages at 1440 and 390 CSS pixels. |
+| 2026-11-27 | Published links and PDF request | Live site, Chromium and HTTPS requests | All 10 internal targets and eight external HTTPS destinations resolved. Both mail links targeted the intended address. The PDF request included the subject “Portfolio PDF Request.” LinkedIn returned HTTP 999 in Chrome and the automated HTTP check, so the profile could not be verified. |
