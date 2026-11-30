@@ -91,7 +91,7 @@
 
 .peach-link { background: var(--peach); }
 .mint-link { background: var(--mint); }
-.dark-link { color: white; background: var(--ink); }
+.portfolio-action.dark-link { color: white; background: var(--ink); }
 
 .home-about { padding-top: clamp(2.75rem, 8vw, 7rem); }
 
