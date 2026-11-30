@@ -89,23 +89,6 @@
   background: #8c80d2;
 }
 
-.home-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1.25rem;
-  min-height: 2.75rem;
-  padding: .65rem 1.1rem;
-  border: 1px solid #24233122;
-  border-radius: 2rem;
-  color: var(--ink);
-  font-weight: 700;
-  text-decoration: none;
-  text-align: center;
-}
-
-.home-link:hover { text-decoration: underline; text-underline-offset: .2em; }
-.lavender-link { background: var(--lavender); }
 .peach-link { background: var(--peach); }
 .mint-link { background: var(--mint); }
 .dark-link { color: white; background: var(--ink); }
@@ -164,10 +147,10 @@
 
 .about-links { margin-top: clamp(1.75rem, 5vw, 4rem); }
 
-.about-links .home-link {
-  padding: .9rem 1.25rem;
-  border-color: var(--ink);
-  border-radius: .9rem;
+.hero-links .portfolio-action {
+  padding: .65rem 1.1rem;
+  border-color: #24233122;
+  border-radius: 2rem;
 }
 
 @media (max-width: 52rem) {

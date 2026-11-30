@@ -22,9 +22,9 @@ import './.vitepress/theme/home.css'
     <span v-for="(height, index) in [36, 60, 24, 50, 76, 38, 64, 30, 48, 34, 68, 30]" :key="index" :style="{ height: height + '%' }"></span>
   </div>
   <div class="home-links hero-links">
-    <a :href="withBase('/projects')" class="home-link lavender-link">Projects</a>
-    <a :href="withBase('/contact-resume#contact')" class="home-link peach-link" target="_self">Contact</a>
-    <a :href="withBase('/contact-resume#resume')" class="home-link mint-link" target="_self">Resume</a>
+    <a :href="withBase('/projects')" class="portfolio-action lavender-link">Projects</a>
+    <a :href="withBase('/contact-resume#contact')" class="portfolio-action peach-link" target="_self">Contact</a>
+    <a :href="withBase('/contact-resume#resume')" class="portfolio-action mint-link" target="_self">Resume</a>
   </div>
 </section>
 
@@ -45,7 +45,7 @@ import './.vitepress/theme/home.css'
     </section>
   </div>
   <div class="home-links about-links">
-    <a :href="withBase('/projects')" class="home-link lavender-link">Projects <span aria-hidden="true">→</span></a>
-    <a :href="withBase('/contact-resume')" class="home-link dark-link">Contact &amp; Resume <span aria-hidden="true">→</span></a>
+    <a :href="withBase('/projects')" class="portfolio-action lavender-link">Projects <span aria-hidden="true">→</span></a>
+    <a :href="withBase('/contact-resume')" class="portfolio-action dark-link">Contact &amp; Resume <span aria-hidden="true">→</span></a>
   </div>
 </section>

@@ -20,7 +20,7 @@ body {
 
 a { color: var(--purple); }
 
-a:focus-visible, main:focus-visible {
+a:focus-visible, button:focus-visible, main:focus-visible {
   outline: 3px solid var(--purple);
   outline-offset: 4px;
 }
@@ -117,3 +117,30 @@ p { line-height: 1.65; }
 }
 
 .music-note { color: var(--purple); }
+
+.portfolio-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  min-height: 2.75rem;
+  padding: .9rem 1.25rem;
+  border: 1px solid var(--ink);
+  border-radius: .9rem;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+}
+
+.portfolio-action:hover { text-decoration: underline; text-underline-offset: .2em; }
+.lavender-link { background: var(--lavender); }
+
+.back-to-top {
+  position: fixed;
+  z-index: 1;
+  right: var(--gutter);
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  cursor: pointer;
+}
