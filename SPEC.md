@@ -54,8 +54,8 @@ Shree confirmed the integrated build is complete. Link to the integrated build a
 ## Contact & Resume
 
 1. Match the left-aligned hero, pale music note, and divider. Put the résumé section first, with the lavender name band and PDF action above the white card body.
-2. Use the supplied Shree K résumé PDF as the source for the public résumé. Summarize Experience while preserving the roles and dates. Use the narrower desktop column for education, certificates, and skills and the wider column for experience, volunteer and extracurricular involvement, and awards and achievements. Allow the card to extend for the complete content. Use a **Request Portfolio PDF** link that opens an email to `sk3724@njit.edu` with the subject **Portfolio PDF Request**. Keep the source PDF outside the deployed site.
-3. Put **Contact & Links** on the left and four linked rows on the right, with labels, short destination text, dividers, and arrows. The rows link to the [personal GitHub](https://github.com/shreek3724), [LinkedIn](https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/), [integrated portfolio repository](https://github.com/shreek3724/IS218IntegratedPortfolio), and `mailto:sk3724@njit.edu`.
+2. Use the supplied Shree K résumé PDF as the source for the public résumé. Summarize Experience while preserving the roles and dates. Use the narrower desktop column for education, certificates, and skills and the wider column for experience, volunteer and extracurricular involvement, and awards and achievements. Allow the card to extend for the complete content. Use a **Request my résumé on LinkedIn** link that opens the LinkedIn profile. Keep the source PDF outside the deployed site.
+3. Put **Contact & Links** on the left and three linked rows on the right, with labels, short destination text, dividers, and arrows. The rows link to the [personal GitHub](https://github.com/shreek3724), [LinkedIn](https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/) and [integrated portfolio repository](https://github.com/shreek3724/IS218IntegratedPortfolio).
 
 ## Responsive behavior
 
@@ -72,6 +72,6 @@ Shree confirmed the integrated build is complete. Link to the integrated build a
 - **Content check:** Compare headings, paragraphs, lists, attribution, résumé sections, evidence, and links to the original. Confirm project statements are supportable and pending items render as text.
 - **Phone and accessibility check:** Use an actual phone and a narrow browser viewport. Verify reflow at 200% zoom, no horizontal overflow or clipping, readable contrast, visible focus, descriptive page titles, logical headings, and semantic landmarks.
 - **Keyboard check:** Use Tab and Shift+Tab to follow the reading order, Enter to open links, and Enter and Space to operate any mobile menu. Verify anchors land at the intended headings, focus stays visible, and navigation has no traps.
-- **Link check:** Open every published destination, including direct routes, project jumps, profiles, repositories, playable demo, checks, and both email links. Confirm the PDF request opens a pre-addressed email with the intended subject, the contact email addresses the correct recipient, and all internal routes work under the GitHub Pages base path.
+- **Link check:** Open every published destination, including direct routes, project jumps, profiles, repositories, playable demo, and checks. Confirm both contact and résumé request links open the intended LinkedIn profile and all internal routes work under the GitHub Pages base path.
 
 The audience explanation is deferred. Keep the full career reflection private in Canvas.

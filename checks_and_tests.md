@@ -38,7 +38,7 @@ Physical phone and full site accessibility checks remain scheduled for the compl
 | --- | --- | --- | --- |
 | 2026-11-27 | Production build and résumé content | macOS, Node.js 22, Chromium | Passed. The build includes the education, experience, certificates, skills, volunteer experience, and awards from both pages of the supplied résumé. |
 | 2026-11-27 | Contact & Resume visual review and reflow | Chromium at 1440, 720, 390, and 320 CSS pixels | Passed. Reviewed the desktop layout against the mockup. The résumé and contact columns stacked without horizontal overflow. |
-| 2026-11-27 | Keyboard navigation and email links | Chromium, local production preview | Passed. Contact and Resume jumps focused the correct headings. Tab reached the request and contact links with visible focus. Enter on the request link targeted `sk3724@njit.edu` with the subject “Portfolio PDF Request.” Enter on the contact link targeted the same address without a subject. |
+| 2026-11-27 | Keyboard navigation and email links | Chromium, local production preview | Passed. Contact and Resume jumps focused the correct headings. Tab reached the request and contact links with visible focus. Enter on the request link targeted the configured address with the subject “Portfolio PDF Request.” Enter on the contact link targeted the same address without a subject. |
 | 2026-11-27 | External contact links | HTTPS and Chromium | Both GitHub URLs returned HTTP 200. The LinkedIn link matches the supplied profile URL. LinkedIn returned HTTP 999 to the automated request. See Phase 5 for the manual verification. |
 
 ## Phase 5 — Final verification

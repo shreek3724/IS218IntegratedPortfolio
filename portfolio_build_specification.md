@@ -105,7 +105,7 @@ Ensure you can complete these checks for the integrity of the site. Log check re
 - **GitHub Profile:** `https://github.com/shreek3724`
 - **LinkedIn:** `https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/`
 - **Portfolio Repository:** `https://github.com/shreek3724/IS218-Portfolio`
-- **Contact Email:** `sk3724@njit.edu`
+- **Contact and résumé requests:** Message me on LinkedIn
 
 ---
 
@@ -171,7 +171,7 @@ Ensure you can complete these checks for the integrity of the site. Log check re
     - **GitHub Profile:** `https://github.com/shreek3724`
     - **LinkedIn:** `https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/`
     - **Portfolio Repository:** `https://github.com/shreek3724/IS218-Portfolio`
-    - **Contact Email:** `sk3724@njit.edu`
+    - **Contact and résumé requests:** Message me on LinkedIn
 
 ---
 
@@ -233,4 +233,4 @@ Ensure you can complete these checks for the integrity of the site. Log check re
     - **GitHub Profile:** `https://github.com/shreek3724`
     - **LinkedIn:** `https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/`
     - **Portfolio Repository:** `https://github.com/shreek3724/IS218-Portfolio`
-    - **Contact Email:** `sk3724@njit.edu`
+    - **Contact and résumé requests:** Message me on LinkedIn

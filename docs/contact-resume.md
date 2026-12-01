@@ -17,7 +17,7 @@ import './.vitepress/theme/contact-resume.css'
 <div class="resume-card">
 <div class="resume-banner">
   <p>Shree K</p>
-  <a href="mailto:sk3724@njit.edu?subject=Portfolio%20PDF%20Request" class="resume-request">Request Portfolio PDF <span aria-hidden="true">→</span></a>
+  <a href="https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/" class="resume-request">Request my résumé on LinkedIn <span aria-hidden="true">→</span></a>
 </div>
 <div class="resume-columns">
 <div class="resume-column">
@@ -174,8 +174,7 @@ September 2024 - May 2025
   </div>
   <ul class="contact-rows">
     <li><a href="https://github.com/shreek3724"><strong>GitHub Profile</strong><span>github.com</span><span aria-hidden="true">→</span></a></li>
-    <li><a href="https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/"><strong>LinkedIn</strong><span>linkedin.com</span><span aria-hidden="true">→</span></a></li>
+    <li><a href="https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/"><strong>Contact me on LinkedIn</strong><span>Message me for a résumé copy</span><span aria-hidden="true">→</span></a></li>
     <li><a href="https://github.com/shreek3724/IS218IntegratedPortfolio"><strong>Portfolio Repository</strong><span>View the build</span><span aria-hidden="true">→</span></a></li>
-    <li><a href="mailto:sk3724@njit.edu"><strong>Contact Email</strong><span>sk3724@njit.edu</span><span aria-hidden="true">→</span></a></li>
   </ul>
 </section>
