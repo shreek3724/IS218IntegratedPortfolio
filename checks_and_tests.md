@@ -69,6 +69,7 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:03 EST | GitHub contact update | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Passed. |
 | 2026-12-05 02:03 EST | GitHub contact update | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Passed. |
 | 2026-12-05 02:03 EST | GitHub contact update | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Checked the prefilled GitHub message and separate résumé request destinations. |
+| 2026-12-05 02:04 EST | GitHub contact update | Deployment and published issue links | GitHub Pages | Pass | Run `47492113858` succeeded. The published message and résumé links contain their respective prefilled titles and bodies. |
 
 ## Phase 1
 
