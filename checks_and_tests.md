@@ -1,5 +1,26 @@
 # Website checks
 
+## Revamp test results
+
+Add one row for every automated test and manual check, including reruns. Record the date and time with the time zone and mark each result **Pass** or **Fail**. Resolve failures and record passing reruns before advancing to the next development phase. [RevampSpec](RevampSpec.md#test-results-and-phase-completion)
+
+| Date and time (with time zone) | Phase | Test or check | Environment | Pass or Fail | Notes |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-05 01:42 EST | Archive baseline | Production build via npm | Local shell | Fail | npm is unavailable on PATH. Retrying with the installed VitePress CLI. |
+| 2026-12-05 01:42 EST | Archive baseline | Production build via VitePress CLI | Bundled Node.js 24 | Fail | macOS rejected the native Rollup module signature. |
+| 2026-12-05 01:43 EST | Archive baseline | Production build via npm | Node.js 22 | Pass | Built all site pages. |
+| 2026-12-05 01:43 EST | Archive baseline | Keyboard shortcuts and native link activation | Node.js 22, sandboxed | Fail | Preview server could not bind (EPERM). |
+| 2026-12-05 01:44 EST | Archive baseline | Keyboard shortcuts and native link activation | Node.js 22, local preview | Fail | Default Playwright Chromium executable was missing. |
+| 2026-12-05 01:44 EST | Archive baseline | Keyboard shortcuts and native link activation | Node.js 22, cached Chromium via BROWSER_BIN | Pass | Passed on rerun. |
+| 2026-12-05 01:43 EST | Archive baseline | Back to Top styling and keyboard focus | Node.js 22, sandboxed | Fail | Preview server could not bind (EPERM). |
+| 2026-12-05 01:44 EST | Archive baseline | Back to Top styling and keyboard focus | Node.js 22, local preview | Fail | Default Playwright Chromium executable was missing. |
+| 2026-12-05 01:44 EST | Archive baseline | Back to Top styling and keyboard focus | Node.js 22, cached Chromium via BROWSER_BIN | Pass | Passed on rerun. |
+| 2026-12-05 01:43 EST | Archive baseline | Back to Top mobile fit and reduced motion | Node.js 22, sandboxed | Fail | Preview server could not bind (EPERM). |
+| 2026-12-05 01:44 EST | Archive baseline | Back to Top mobile fit and reduced motion | Node.js 22, local preview | Fail | Default Playwright Chromium executable was missing. |
+| 2026-12-05 01:44 EST | Archive baseline | Back to Top mobile fit and reduced motion | Node.js 22, cached Chromium via BROWSER_BIN | Pass | Passed on rerun. |
+
+| 2026-12-05 01:44 EST | Archive baseline | Archive snapshot matches latest old-site commit | Local Git | Pass | All 24 tracked files match `0fa2b45` byte for byte. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
