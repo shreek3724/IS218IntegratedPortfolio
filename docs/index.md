@@ -11,6 +11,7 @@ import benchBolts from './assets/landing/bench-bolts.png'
 import calculator from './assets/landing/cli-calculator.png'
 
 const artConservatorPath = '/art-conservator'
+const benchBoltsPath = '/bench-bolts'
 const projects = [
   {
     title: 'Art Conservator',
@@ -26,7 +27,7 @@ const projects = [
     image: benchBolts,
     alt: 'The Bench & Bolts dashboard lists repair requests and their statuses.',
     style: 'bench',
-    href: ''
+    href: benchBoltsPath
   },
   {
     title: 'CLI Calculator',
@@ -64,6 +65,7 @@ const skills = [
   <div class="landing-featured">
     <img :src="featured" width="805" height="600" alt="Art Conservator brings artwork back to life in a cozy game. Bench & Bolts solves a repair workflow problem for a small business.">
     <a class="landing-featured-art" :href="withBase(artConservatorPath)" aria-label="View featured Art Conservator case study"></a>
+    <a class="landing-featured-bench" :href="withBase(benchBoltsPath)" aria-label="View featured Bench &amp; Bolts case study"></a>
   </div>
 </section>
 

@@ -150,6 +150,37 @@ Add one row for every automated test and manual check, including reruns. Record 
 
 | 2026-12-05 02:29 EST | Art Conservator intro reorder | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47494261008`. |
 | 2026-12-05 02:29 EST | Art Conservator intro reorder | Published reading order | GitHub Pages | Pass | Verified the title, actions, overview, and process come before the gameplay screenshot and What I Built. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Production build | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Art Conservator landing links and intro reading order | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Art Conservator mobile fit and evidence navigation | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Art Conservator demo navigation on the shared host | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Bench & Bolts landing entry links and Selected Work return | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Bench & Bolts mobile fit, evidence focus, and demo activation | Node.js 22 / local Chromium | Pass | Run 1 passed. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Desktop axe-core scan | Chromium at 1298px | Fail | Two evidence links had accessible names that did not include the visible label. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Mobile axe-core scan | Chromium at 390px | Fail | Two evidence links had accessible names that did not include the visible label. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Production build | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Art Conservator landing links and intro reading order | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Art Conservator mobile fit and evidence navigation | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Art Conservator demo navigation on the shared host | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Bench & Bolts landing entry links and Selected Work return | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Bench & Bolts mobile fit, evidence focus, and demo activation | Node.js 22 / local Chromium | Pass | Run 2 passed. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Desktop axe-core scan | Chromium at 1298px | Pass | No WCAG 2.0 or 2.1 A/AA violations after matching the visible evidence labels. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Mobile axe-core scan | Chromium at 390px | Pass | No WCAG 2.0 or 2.1 A/AA violations after matching the visible evidence labels. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Desktop visual review | Chromium at 1298px | Pass | Compared the layout, panels, and artwork with the Final Screens frame. |
+| 2026-12-05 02:34 EST | Bench & Bolts | Mobile visual review | Chromium at 390px | Pass | Reviewed stacked content, workflow panels, and link placement. |
+| 2026-12-05 02:35 EST | Bench & Bolts | Game demo URL | Public GitHub Pages | Pass | Demo endpoint returned HTTP 200. |
 
 ## Phase 1
 

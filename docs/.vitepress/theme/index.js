@@ -5,6 +5,7 @@ import LandingLayout from './LandingLayout.vue'
 import './style.css'
 import './landing.css'
 import './art-conservator.css'
+import './bench-bolts.css'
 
 export default {
   Layout: {

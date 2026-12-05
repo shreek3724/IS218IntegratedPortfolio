@@ -147,7 +147,7 @@ test('landing assets load and contact links use their intended destinations', as
     await picture.scrollIntoViewIfNeeded()
     await picture.evaluate(image => image.decode())
   }
-  assert.equal(await page.getByRole('article').getByRole('link').count(), 2)
+  assert.equal(await page.getByRole('article').getByRole('link').count(), 4)
   const message = new URL(await page.getByRole('link', { name: 'GitHub' }).getAttribute('href'))
   assert.equal(message.origin, 'https://github.com')
   assert.equal(message.pathname, '/shreek3724/IS218IntegratedPortfolio/issues/new')
@@ -247,4 +247,71 @@ test('Try it out leaves the portfolio and opens the game on the same GitHub Page
   assert.equal(navigation.resourceType(), 'document')
   await page.getByRole('heading', { name: 'Art Conservator game' }).waitFor()
   assert.equal(page.url(), gameUrl)
+})
+
+test('Bench & Bolts image, arrow, and featured preview link to the case study', async t => {
+  const page = await openPortfolio(t)
+  const project = page.getByRole('article').filter({ has: page.getByRole('heading', { name: 'Bench & Bolts' }) })
+  const image = project.getByRole('link', { name: 'View Bench & Bolts case study' })
+  const arrow = project.getByRole('link', { name: 'View Bench & Bolts', exact: true })
+  const featured = page.getByRole('link', { name: 'View featured Bench & Bolts case study' })
+  for (const link of [image, arrow, featured]) {
+    await link.click()
+    await page.waitForURL(base + 'bench-bolts')
+    await page.getByRole('heading', { level: 1, name: 'Bench Bolt' }).waitFor()
+    await page.getByRole('link', { name: 'See more projects' }).press('Enter')
+    await page.waitForURL(base + '#work')
+    await expectFocus(page, page.locator('#work'))
+  }
+})
+
+test('Bench & Bolts fits mobile and its demo works by keyboard and touch', async t => {
+  const page = await openPortfolio(t, { ...devices['iPhone 13'] })
+  await page.getByRole('link', { name: 'View Bench & Bolts case study', exact: true }).tap()
+  const caseUrl = base + 'bench-bolts'
+  await page.waitForURL(caseUrl)
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 844 })
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
+  }
+  for (const picture of await page.locator('.bench-study img').all()) {
+    await picture.scrollIntoViewIfNeeded()
+    await picture.evaluate(element => element.decode())
+  }
+
+  const expected = [
+    ['Try it out', 'https://apink634.github.io/is218-bench-bolt/'],
+    ['See the code', 'https://github.com/apink634/is218-bench-bolt'],
+    ['See the Tests', '/TEST-RESULTS.md'],
+    ['AuthService.ts', '/src/lib/services/AuthService.ts'],
+    ['RequestValidator.ts', '/src/lib/domain/RequestValidator.ts'],
+    ['RequestService.ts', '/src/lib/services/RequestService.ts'],
+    ['TEST-RESULTS.md', '/TEST-RESULTS.md'],
+    ['Open evidence for browser and accessibility tests', '/tests/a11y/pages.spec.ts'],
+    ['Open evidence for unit tests', '/src/lib'],
+    ['Issue #20', '/issues/20']
+  ]
+  const demoUrl = expected[0][1]
+  await page.route(demoUrl, route => route.fulfill({
+    contentType: 'text/html',
+    body: '<h1>Bench &amp; Bolts demo</h1>'
+  }))
+  await page.getByRole('link', { name: 'Contact', exact: true }).focus()
+  for (const [name, href] of expected) {
+    const link = page.getByRole('link', { name, exact: true })
+    await page.keyboard.press('Tab')
+    await expectFocus(page, link)
+    assert.equal(await link.evaluate(node => node.matches(':focus-visible')), true)
+    const target = await link.getAttribute('href')
+    assert.ok(href.startsWith('https:') ? target === href : target.endsWith(href))
+  }
+
+  const demo = page.getByRole('link', { name: 'Try it out' })
+  await demo.press('Enter')
+  await page.waitForURL(demoUrl)
+  await page.getByRole('heading', { name: 'Bench & Bolts demo' }).waitFor()
+  await page.goBack()
+  await page.waitForURL(caseUrl)
+  await demo.tap()
+  await page.waitForURL(demoUrl)
 })

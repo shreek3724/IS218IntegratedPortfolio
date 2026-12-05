@@ -144,27 +144,8 @@
 
 .art-feedback-grid .landing-pill { margin-bottom: .65rem; }
 
-.art-explore { background: var(--lavender); }
-
-.art-explore-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
-  align-items: center;
-  gap: 1.5rem;
-  padding-block: clamp(2.5rem, 4vw, 4rem);
-  font-size: clamp(1rem, 1.45vw, 1.2rem);
-}
-
-.art-explore h2 {
-  margin-block: .4em .45em;
-  font: 700 clamp(2.2rem, 4.2vw, 4.15rem)/1.03 Georgia, serif;
-  letter-spacing: -.045em;
-}
-
-.art-explore .landing-pill { background: var(--paper); }
-
 @media (max-width: 760px) {
-  .art-intro-grid, .art-steps, .art-stack-grid, .art-feedback-grid, .art-explore-inner {
+  .art-intro-grid, .art-steps, .art-stack-grid, .art-feedback-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 

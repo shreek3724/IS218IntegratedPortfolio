@@ -1,0 +1,114 @@
+.bench-study {
+  --bench-green: #b8d9aa;
+  --bench-panel-radius: 1.2rem;
+  font-size: clamp(1rem, 1.45vw, 1.25rem);
+}
+
+.bench-study .landing-kicker, .bench-feedback h3 { text-transform: uppercase; }
+
+.bench-intro { padding-block: 1.75rem 2.25rem; }
+
+.bench-split {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.bench-intro-grid { align-items: center; margin-block: 2.4rem clamp(2rem, 5vw, 4.5rem); }
+.bench-study h1 { font-size: clamp(3.5rem, 7.8vw, 7rem); white-space: normal; }
+.bench-study .bench-tagline {
+  margin-block: .75em .85em;
+  font-size: clamp(1.55rem, 2.6vw, 2.4rem);
+  line-height: 1.2;
+  letter-spacing: -.045em;
+}
+
+.bench-actions { display: flex; flex-wrap: wrap; gap: .85rem; }
+.bench-study .landing-pill { border: var(--edge); }
+.bench-actions .landing-pill { flex: 1 1 10rem; white-space: nowrap; }
+.bench-study .bench-demo { color: var(--paper); background: var(--ink); }
+.bench-study .bench-tests-link { background: var(--yellow); }
+.bench-intro-copy { display: grid; gap: clamp(1.25rem, 4vw, 3.8rem); }
+.bench-intro-copy .landing-kicker { margin-bottom: 1.2rem; }
+
+.bench-figure {
+  margin: 0;
+  padding: clamp(.9rem, 1.8vw, 1.5rem);
+  border: var(--edge);
+  border-radius: var(--bench-panel-radius);
+  background: var(--blue);
+}
+
+.bench-figure img { width: 100%; border-radius: .7rem; }
+.bench-figure figcaption { margin-bottom: clamp(.75rem, 1.8vw, 1.5rem); }
+.bench-band { border-block: var(--edge); }
+.bench-band, .bench-workflow { padding-block: clamp(2.5rem, 4.5vw, 4rem); }
+.bench-contributions { background: var(--bench-green); }
+.bench-section-heading { align-items: start; margin-block: 2rem clamp(1.75rem, 4vw, 3.8rem); }
+
+.bench-study h2 { font-size: clamp(2.65rem, 5.2vw, 5rem); }
+.bench-contributions .bench-split { grid-template-columns: .87fr 1fr; }
+.bench-contributions h2 { font-size: clamp(2.45rem, 4.25vw, 4.4rem); }
+
+.bench-contribution-grid, .bench-workflow-grid, .bench-proof-grid, .bench-feedback-grid {
+  display: grid;
+  gap: clamp(1rem, 2.25vw, 2.2rem);
+}
+
+.bench-contribution-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.bench-workflow-grid, .bench-proof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.bench-feedback-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.bench-card, .bench-feedback-grid {
+  border: var(--edge);
+  border-radius: var(--bench-panel-radius);
+  background: var(--paper);
+  padding: clamp(1.15rem, 2.3vw, 2rem);
+}
+
+.bench-card { display: grid; grid-template-rows: auto 1fr auto; gap: 1.3rem; }
+.bench-study h3 {
+  font-size: clamp(1.4rem, 2.15vw, 1.95rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+
+.bench-contribution-grid p, .bench-feedback-grid p { font-size: .92em; }
+.bench-file {
+  justify-self: start;
+  font: 600 clamp(.78rem, 1.05vw, .95rem)/1.5 var(--mono);
+  overflow-wrap: anywhere;
+}
+
+.bench-workflow-grid h3 { margin-block: 1rem .35rem; }
+.bench-workflow-grid > :nth-child(2) .bench-figure { background: var(--lavender); }
+.bench-workflow-grid > :nth-child(3) .bench-figure { background: var(--yellow); }
+.bench-workflow-grid > :nth-child(4) .bench-figure { background: var(--pink); }
+
+.bench-proof { background: var(--yellow); }
+.bench-proof .bench-split { grid-template-columns: .55fr 1fr; }
+.bench-proof .bench-split p + p { margin-top: 1.15rem; }
+
+.bench-feedback { background: var(--pink); }
+.bench-feedback h2 { margin-block: .5em .65em; }
+.bench-feedback h3 {
+  font: 500 .8rem/1.3 var(--mono);
+  min-height: 2.4rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid;
+}
+
+.bench-feedback .landing-pill { width: 100%; }
+
+@media (max-width: 850px) {
+  .bench-study .bench-split, .bench-contribution-grid, .bench-feedback-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bench-feedback h3 { min-height: 0; padding-bottom: .5rem; margin-bottom: .65rem; }
+}
+
+@media (max-width: 600px) {
+  .bench-workflow-grid, .bench-proof-grid { grid-template-columns: minmax(0, 1fr); }
+  .bench-actions .landing-pill { flex: 0 1 auto; padding-inline: 1.15rem; }
+}

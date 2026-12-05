@@ -28,3 +28,7 @@ Edit landing-page text, project cards, and contact destinations in [docs/index.m
 ## Update Art Conservator
 
 Edit case-study text, link destinations, and image references in [docs/art-conservator.md](docs/art-conservator.md). Store replacement screenshots in [docs/assets/art-conservator](docs/assets/art-conservator) and edit the layout in [art-conservator.css](docs/.vitepress/theme/art-conservator.css).
+
+## Update Bench & Bolts
+
+Edit the case-study text, evidence links, and screenshot references in [docs/bench-bolts.md](docs/bench-bolts.md). Store replacement screenshots in [docs/assets/bench-bolts](docs/assets/bench-bolts) and edit the layout in [bench-bolts.css](docs/.vitepress/theme/bench-bolts.css).

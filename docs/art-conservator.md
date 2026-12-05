@@ -4,7 +4,7 @@ portfolio: true
 ---
 
 <script setup>
-import { withBase } from 'vitepress'
+import CaseStudyExplore from './.vitepress/theme/CaseStudyExplore.vue'
 import gameplay from './assets/art-conservator/gameplay.png'
 import mixture from './assets/art-conservator/solvent-mixture.png'
 import solution from './assets/art-conservator/apply-solution.png'
@@ -114,16 +114,5 @@ const steps = [
     </div>
   </section>
 
-  <section class="art-explore" aria-labelledby="art-explore">
-    <div class="landing-shell art-explore-inner">
-      <div>
-        <p class="landing-kicker">Keep Exploring</p>
-        <h2 id="art-explore">There’s more to explore.</h2>
-        <a class="landing-pill" :href="withBase('/#work')" target="_self">
-          See more projects <span aria-hidden="true">→</span>
-        </a>
-      </div>
-      <p>Return to my portfolio and explore the other projects.</p>
-    </div>
-  </section>
+  <CaseStudyExplore />
 </article>

@@ -103,12 +103,21 @@
 .landing-pill:hover { background: #bcb0e3; }
 .landing-featured { position: relative; width: 104%; max-width: 104%; }
 
-.landing-featured-art {
+.landing-featured-art, .landing-featured-bench {
   position: absolute;
+  border-radius: .8rem;
+}
+
+.landing-featured-art {
   inset: 5% auto auto 4%;
   width: 53%;
   height: 50%;
-  border-radius: .8rem;
+}
+
+.landing-featured-bench {
+  inset: 55% 7% auto auto;
+  width: 44%;
+  height: 41%;
 }
 
 .landing-work .landing-kicker { letter-spacing: .13em; }
