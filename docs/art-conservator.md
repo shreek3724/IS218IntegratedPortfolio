@@ -26,11 +26,6 @@ const steps = [
 <article class="art-study">
   <div class="landing-shell art-intro">
     <p class="landing-kicker">Art Conservator / Individual Project</p>
-    <figure class="art-preview">
-      <figcaption class="landing-kicker">01 / Gameplay</figcaption>
-      <img :src="gameplay" width="976" height="617"
-        alt="Art Conservator gameplay with the Golden Valley painting, restoration progress, treatment notes, and tools.">
-    </figure>
     <h1 tabindex="-1">Art Conservator</h1>
     <div class="art-actions">
       <a class="landing-pill art-dark" :href="game" target="_self">Try it out <span aria-hidden="true">→</span></a>
@@ -52,6 +47,11 @@ const steps = [
         <a class="landing-pill art-small-action" :href="spec">See the Spec <span aria-hidden="true">→</span></a>
       </section>
     </div>
+    <figure class="art-preview">
+      <figcaption class="landing-kicker">01 / Gameplay</figcaption>
+      <img :src="gameplay" width="976" height="617"
+        alt="Art Conservator gameplay with the Golden Valley painting, restoration progress, treatment notes, and tools.">
+    </figure>
   </div>
 
   <section class="landing-shell art-build" aria-labelledby="art-build">

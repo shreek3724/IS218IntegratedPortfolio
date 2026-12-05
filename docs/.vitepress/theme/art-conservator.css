@@ -14,7 +14,7 @@
 .art-intro { padding-top: 1.75rem; }
 
 .art-preview {
-  margin: 1.65rem 0 clamp(1.65rem, 4vw, 3.25rem);
+  margin: clamp(1.65rem, 4vw, 3.25rem) 0 0;
   padding: 1rem clamp(1rem, 1.8vw, 1.6rem) 1.4rem;
   border: var(--edge);
   border-radius: var(--art-panel-radius);
@@ -30,7 +30,7 @@
 .art-study h1 {
   font-size: clamp(3rem, 7.45vw, 7rem);
   white-space: normal;
-  margin-bottom: 1.4rem;
+  margin-block: 1.65rem 1.4rem;
 }
 
 .art-actions {

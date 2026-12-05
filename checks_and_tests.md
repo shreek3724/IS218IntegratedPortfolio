@@ -124,6 +124,29 @@ Add one row for every automated test and manual check, including reruns. Record 
 
 | 2026-12-05 02:19 EST | Art Conservator demo fix | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47493407367`. |
 | 2026-12-05 02:19 EST | Art Conservator demo fix | Live Try it out click | GitHub Pages / Chromium | Pass | Clicking the deployed button opened the exact game URL in the same tab with HTTP 200. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Production build | Node.js 22 | Pass | Built the reordered case-study page. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Keyboard shortcuts and native navigation | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Back to Top styling and keyboard focus | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Back to Top mobile fit and reduced motion | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Tab order and visible focus | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Mobile viewport fit and touch navigation | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Assets and contact destinations | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Art Conservator landing links and intro reading order | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Art Conservator mobile fit and evidence navigation | Local Chromium | Pass | Browser run 1 passed. |
+| 2026-12-05 02:26 EST | Art Conservator intro reorder | Try it out navigates to the game | Local Chromium | Fail | Test setup expected the demo button to require scrolling. The button is now near the top. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Keyboard shortcuts and native navigation | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Back to Top styling and keyboard focus | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Back to Top mobile fit and reduced motion | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Tab order and visible focus | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Mobile viewport fit and touch navigation | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Assets and contact destinations | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Art Conservator landing links and intro reading order | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Art Conservator mobile fit and evidence navigation | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Try it out navigates to the game | Local Chromium | Pass | Browser run 2 passed. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Desktop axe-core scan | Chromium at 1298px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Mobile axe-core scan | Chromium at 390px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Desktop visual review | Chromium at 1298px | Pass | Title, actions, overview and process appear before the gameplay screenshot. |
+| 2026-12-05 02:27 EST | Art Conservator intro reorder | Mobile visual review | Chromium at 390px | Pass | Stacked intro and buttons precede the gameplay screenshot. |
 
 ## Phase 1
 

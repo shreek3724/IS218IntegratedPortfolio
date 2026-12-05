@@ -173,6 +173,7 @@ test('Art Conservator landing image and arrow open the case study', async t => {
   await imageLink.press('Enter')
   await page.waitForURL(base + 'art-conservator')
   await page.getByRole('heading', { level: 1, name: 'Art Conservator' }).waitFor()
+  await page.locator('.art-intro h1 ~ .art-intro-grid + .art-preview').waitFor()
   await page.getByRole('link', { name: 'Work', exact: true }).click()
   await page.waitForURL(base + '#work')
   await expectFocus(page, page.locator('#work'))
@@ -237,8 +238,8 @@ test('Try it out leaves the portfolio and opens the game on the same GitHub Page
 
   await page.goto(host + portfolioPath + 'art-conservator')
   const demo = page.getByRole('link', { name: 'Try it out' })
-  await demo.scrollIntoViewIfNeeded()
-  await page.getByRole('button', { name: 'Back to Top' }).waitFor()
+  await page.evaluate(() => scrollTo(0, 400))
+  await page.getByRole('button', { name: 'Back to Top' }).waitFor({ timeout: 5000 })
   const [navigation] = await Promise.all([
     page.waitForRequest(request => request.isNavigationRequest() && request.url() === gameUrl, { timeout: 5000 }),
     demo.click()
