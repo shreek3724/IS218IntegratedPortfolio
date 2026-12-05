@@ -122,6 +122,9 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:18 EST | Art Conservator demo fix | Art Conservator mobile fit and evidence navigation | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
 | 2026-12-05 02:18 EST | Art Conservator demo fix | Try it out navigates to the game | Node.js 22 / local Chromium | Pass | Click made a document navigation to the exact game URL. |
 
+| 2026-12-05 02:19 EST | Art Conservator demo fix | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47493407367`. |
+| 2026-12-05 02:19 EST | Art Conservator demo fix | Live Try it out click | GitHub Pages / Chromium | Pass | Clicking the deployed button opened the exact game URL in the same tab with HTTP 200. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
