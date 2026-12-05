@@ -216,3 +216,34 @@ test('Art Conservator fits narrow screens and its evidence links are keyboard re
   await page.waitForURL(base + '#work')
   await expectFocus(page, page.locator('#work'))
 })
+
+test('Try it out leaves the portfolio and opens the game on the same GitHub Pages host', async t => {
+  const page = await browser.newPage()
+  t.after(() => page.close())
+  const host = 'https://shreek3724.github.io'
+  const portfolioPath = '/IS218IntegratedPortfolio/'
+  const gameUrl = host + '/IS218IntegratedGame/'
+
+  // Serve the local build under the public origin so the router sees both sites as same-origin.
+  await page.route(host + portfolioPath + '**', async route => {
+    const url = new URL(route.request().url())
+    const response = await route.fetch({ url: new URL(url.pathname + url.search, base).href })
+    await route.fulfill({ response })
+  })
+  await page.route(host + '/IS218IntegratedGame/**', route => route.fulfill({
+    contentType: 'text/html',
+    body: '<h1>Art Conservator game</h1>'
+  }))
+
+  await page.goto(host + portfolioPath + 'art-conservator')
+  const demo = page.getByRole('link', { name: 'Try it out' })
+  await demo.scrollIntoViewIfNeeded()
+  await page.getByRole('button', { name: 'Back to Top' }).waitFor()
+  const [navigation] = await Promise.all([
+    page.waitForRequest(request => request.isNavigationRequest() && request.url() === gameUrl, { timeout: 5000 }),
+    demo.click()
+  ])
+  assert.equal(navigation.resourceType(), 'document')
+  await page.getByRole('heading', { name: 'Art Conservator game' }).waitFor()
+  assert.equal(page.url(), gameUrl)
+})

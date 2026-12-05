@@ -109,6 +109,18 @@ Add one row for every automated test and manual check, including reruns. Record 
 
 | 2026-12-05 02:14 EST | Art Conservator | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47492958654`. |
 | 2026-12-05 02:14 EST | Art Conservator | Published case study and navigation | GitHub Pages | Pass | Verified the direct URL, both landing images and the card arrow, return links, and all five evidence destinations in the published HTML. |
+| 2026-12-05 02:17 EST | Art Conservator demo fix | Production build for reproduction | Node.js 22 | Pass | Built the original link behavior for the regression test. |
+| 2026-12-05 02:17 EST | Art Conservator demo fix | Try it out navigates to the game | Chromium on the shared GitHub Pages origin | Fail | VitePress intercepted the click, so no document navigation reached the game. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Production build | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Art Conservator landing links and return navigation | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Art Conservator mobile fit and evidence navigation | Node.js 22 / local Chromium | Pass | Passed after the navigation fix. |
+| 2026-12-05 02:18 EST | Art Conservator demo fix | Try it out navigates to the game | Node.js 22 / local Chromium | Pass | Click made a document navigation to the exact game URL. |
 
 ## Phase 1
 

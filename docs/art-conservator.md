@@ -33,7 +33,7 @@ const steps = [
     </figure>
     <h1 tabindex="-1">Art Conservator</h1>
     <div class="art-actions">
-      <a class="landing-pill art-dark" :href="game">Try it out <span aria-hidden="true">→</span></a>
+      <a class="landing-pill art-dark" :href="game" target="_self">Try it out <span aria-hidden="true">→</span></a>
       <a class="landing-pill" :href="repository">See the code <span aria-hidden="true">→</span></a>
       <a class="landing-pill art-yellow" :href="tests">See the Tests <span aria-hidden="true">→</span></a>
     </div>
