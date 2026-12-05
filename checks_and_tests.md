@@ -197,6 +197,8 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:41 EST | Bench & Bolts title | Bench & Bolts landing links and exact case-study title | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
 | 2026-12-05 02:41 EST | Bench & Bolts title | Bench & Bolts mobile fit, evidence focus, and demo activation | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
 
+| 2026-12-05 02:42 EST | Bench & Bolts title | Deployment and published heading | GitHub Pages | Pass | Run `47495320460` succeeded. The live main heading reads Bench & Bolts. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
