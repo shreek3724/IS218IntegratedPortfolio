@@ -6,6 +6,7 @@ import './style.css'
 import './landing.css'
 import './art-conservator.css'
 import './bench-bolts.css'
+import './cli-calculator.css'
 
 export default {
   Layout: {

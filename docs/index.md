@@ -35,7 +35,7 @@ const projects = [
     image: calculator,
     alt: 'An illustrated calculator beside a terminal showing the result of adding 12 and 8.',
     style: 'calculator',
-    href: ''
+    href: '/cli-calculator'
   }
 ]
 

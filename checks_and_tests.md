@@ -198,6 +198,26 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:41 EST | Bench & Bolts title | Bench & Bolts mobile fit, evidence focus, and demo activation | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
 
 | 2026-12-05 02:42 EST | Bench & Bolts title | Deployment and published heading | GitHub Pages | Pass | Run `47495320460` succeeded. The live main heading reads Bench & Bolts. |
+| 2026-12-05 02:48 EST | CLI Calculator | Calculator project pytest suite | Python 3.12.14, source commit `9feb336` | Pass | All 41 project tests passed. |
+| 2026-12-05 02:48 EST | CLI Calculator | Calculator example and rejected input | Python 3.12.14, source commit `9feb336` | Pass | `add 12 8` returned `20.0000`; invalid input was rejected and excluded from history. |
+| 2026-12-05 02:52 EST | CLI Calculator | Production build | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Art Conservator landing links and intro reading order | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Art Conservator mobile fit and evidence navigation | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Art Conservator demo navigation on the shared host | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Bench & Bolts landing links and case-study title | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Bench & Bolts mobile fit, evidence focus, and demo activation | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | CLI Calculator landing image, arrow, and Selected Work return | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | CLI Calculator setup anchor, evidence links, keyboard focus, and mobile fit | Node.js 22 / local Chromium | Pass | Verified with the CLI Calculator case study included. |
+| 2026-12-05 02:52 EST | CLI Calculator | Desktop axe-core scan | Chromium at 1298px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 02:52 EST | CLI Calculator | Mobile axe-core scan | Chromium at 390px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 02:52 EST | CLI Calculator | Desktop visual review | Chromium at 1298px | Pass | Compared with the Final Screens frame, including the approved example and notes. |
+| 2026-12-05 02:52 EST | CLI Calculator | Mobile visual review | Chromium at 390px | Pass | Reviewed the stacked setup, example, and source cards. |
 
 ## Phase 1
 

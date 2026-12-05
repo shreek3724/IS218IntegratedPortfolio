@@ -32,3 +32,7 @@ Edit case-study text, link destinations, and image references in [docs/art-conse
 ## Update Bench & Bolts
 
 Edit the case-study text, evidence links, and screenshot references in [docs/bench-bolts.md](docs/bench-bolts.md). Store replacement screenshots in [docs/assets/bench-bolts](docs/assets/bench-bolts) and edit the layout in [bench-bolts.css](docs/.vitepress/theme/bench-bolts.css).
+
+## Update CLI Calculator
+
+Edit the case-study copy, commands, evidence links, and screenshot reference in [docs/cli-calculator.md](docs/cli-calculator.md). Store replacement artwork in [docs/assets/cli-calculator](docs/assets/cli-calculator) and update the layout in [cli-calculator.css](docs/.vitepress/theme/cli-calculator.css).

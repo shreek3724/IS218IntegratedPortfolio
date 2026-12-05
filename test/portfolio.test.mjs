@@ -147,7 +147,7 @@ test('landing assets load and contact links use their intended destinations', as
     await picture.scrollIntoViewIfNeeded()
     await picture.evaluate(image => image.decode())
   }
-  assert.equal(await page.getByRole('article').getByRole('link').count(), 4)
+  assert.equal(await page.getByRole('article').getByRole('link').count(), 6)
   const message = new URL(await page.getByRole('link', { name: 'GitHub' }).getAttribute('href'))
   assert.equal(message.origin, 'https://github.com')
   assert.equal(message.pathname, '/shreek3724/IS218IntegratedPortfolio/issues/new')
@@ -314,4 +314,66 @@ test('Bench & Bolts fits mobile and its demo works by keyboard and touch', async
   await page.waitForURL(caseUrl)
   await demo.tap()
   await page.waitForURL(demoUrl)
+})
+
+test('CLI Calculator landing image and arrow open the case study', async t => {
+  const page = await openPortfolio(t)
+  const caseUrl = base + 'cli-calculator'
+  const entryLinks = ['View CLI Calculator case study', 'View CLI Calculator']
+  for (const name of entryLinks) {
+    await page.getByRole('link', { name, exact: true }).click()
+    await page.waitForURL(caseUrl)
+    await page.getByRole('heading', { level: 1, name: 'CLI Calculator' }).waitFor()
+    await page.getByRole('link', { name: 'See more projects' }).press('Enter')
+    await page.waitForURL(base + '#work')
+    await expectFocus(page, page.locator('#work'))
+  }
+})
+
+test('CLI Calculator setup is keyboard and touch accessible and fits narrow screens', async t => {
+  const page = await openPortfolio(t, { ...devices['iPhone 13'] })
+  await page.getByRole('link', { name: 'View CLI Calculator case study', exact: true }).tap()
+  const caseUrl = base + 'cli-calculator'
+  await page.waitForURL(caseUrl)
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 844 })
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
+  }
+  const terminal = page.getByRole('img', { name: /Terminal showing the command add 12 8/ })
+  await terminal.evaluate(image => image.decode())
+
+  const repo = 'https://github.com/shreek3724/IS218DesignPatternsStatsCalculator'
+  const links = [
+    ['See the code', repo],
+    ['See the Tests', '/tests'],
+    ['Try it out', '#try-it-out']
+  ]
+  await page.getByRole('link', { name: 'Contact', exact: true }).focus()
+  for (const [name, href] of links) {
+    await page.keyboard.press('Tab')
+    const link = page.getByRole('link', { name, exact: true })
+    await expectFocus(page, link)
+    assert.equal(await link.evaluate(node => node.matches(':focus-visible')), true)
+    assert.ok((await link.getAttribute('href')).endsWith(href))
+  }
+
+  await keyNavigation(page, 'Enter', 'cli-calculator#try-it-out', page.locator('#try-it-out'))
+  for (const [label, href] of [
+    ['View repository', repo],
+    ['prepare_command()', '/calculator/cli.py'],
+    ['numeric_values()', '/calculator/validation.py'],
+    ['CalculationFactory.create()', '/calculator/factory.py'],
+    ['CalculatorSession.calculate()', '/calculator/session.py']
+  ]) {
+    await page.keyboard.press('Tab')
+    const link = page.getByRole('link', { name: label, exact: true })
+    await expectFocus(page, link)
+    assert.ok((await link.getAttribute('href')).endsWith(href))
+  }
+
+  await page.goto(caseUrl)
+  await page.getByRole('link', { name: 'Try it out', exact: true }).tap()
+  await page.waitForURL(caseUrl + '#try-it-out')
+  await expectFocus(page, page.locator('#try-it-out'))
+  assert.match(await page.locator('.cli-example').innerText(), /Result: 20\.0000/)
 })
