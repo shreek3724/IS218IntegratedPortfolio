@@ -148,6 +148,9 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:27 EST | Art Conservator intro reorder | Desktop visual review | Chromium at 1298px | Pass | Title, actions, overview and process appear before the gameplay screenshot. |
 | 2026-12-05 02:27 EST | Art Conservator intro reorder | Mobile visual review | Chromium at 390px | Pass | Stacked intro and buttons precede the gameplay screenshot. |
 
+| 2026-12-05 02:29 EST | Art Conservator intro reorder | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47494261008`. |
+| 2026-12-05 02:29 EST | Art Conservator intro reorder | Published reading order | GitHub Pages | Pass | Verified the title, actions, overview, and process come before the gameplay screenshot and What I Built. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
