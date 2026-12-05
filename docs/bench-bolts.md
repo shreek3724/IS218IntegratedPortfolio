@@ -154,7 +154,7 @@ const workflow = [
         <section class="bench-card">
           <h3>Phase 2 — Unit tests</h3>
           <p>Vitest fed sample data into the app logic and checked the results: repair prices added up, invalid forms were rejected, requests saved with tracking numbers, status changes couldn't skip steps, and earnings counted only completed jobs. We also checked that incorrect demo sign-ins were rejected.</p>
-          <a class="bench-file" :href="repo + '/tree/' + revision + '/src/lib'" aria-label="Open evidence for unit tests">Open evidence <span aria-hidden="true">→</span></a>
+          <a class="bench-file" :href="tests + '#L594'">View unit test results <span aria-hidden="true">→</span></a>
         </section>
       </div>
     </div>

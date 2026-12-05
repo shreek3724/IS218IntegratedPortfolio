@@ -290,7 +290,7 @@ test('Bench & Bolts fits mobile and its demo works by keyboard and touch', async
     ['RequestService.ts', '/src/lib/services/RequestService.ts'],
     ['TEST-RESULTS.md', '/TEST-RESULTS.md'],
     ['View browser accessibility test', '/tests/a11y/pages.spec.ts'],
-    ['Open evidence for unit tests', '/src/lib'],
+    ['View unit test results', '/TEST-RESULTS.md#L594'],
     ['Issue #20', '/issues/20']
   ]
   await page.getByRole('heading', { name: 'Closed GitHub Issue & Successful Retry' }).waitFor()
