@@ -62,6 +62,13 @@ Add one row for every automated test and manual check, including reruns. Record 
 
 | 2026-12-05 02:01 EST | Landing page | Production build and deployment | GitHub Actions | Pass | Build and deploy jobs both succeeded in run `47491793402`. |
 | 2026-12-05 02:01 EST | Landing page | Published homepage and link targets | GitHub Pages | Pass | Existing URL served the new homepage with the expected section anchors, GitHub profile, LinkedIn profile, and prefilled issue URL. |
+| 2026-12-05 02:03 EST | GitHub contact update | Production build | Node.js 22 / local Chromium | Pass | Passed. |
+| 2026-12-05 02:03 EST | GitHub contact update | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Passed. |
+| 2026-12-05 02:03 EST | GitHub contact update | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Passed. |
+| 2026-12-05 02:03 EST | GitHub contact update | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Passed. |
+| 2026-12-05 02:03 EST | GitHub contact update | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Passed. |
+| 2026-12-05 02:03 EST | GitHub contact update | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Passed. |
+| 2026-12-05 02:03 EST | GitHub contact update | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Checked the prefilled GitHub message and separate résumé request destinations. |
 
 ## Phase 1
 

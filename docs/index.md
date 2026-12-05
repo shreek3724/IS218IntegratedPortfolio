@@ -37,13 +37,16 @@ const projects = [
   }
 ]
 
-const github = 'https://github.com/shreek3724'
+const newIssue = 'https://github.com/shreek3724/IS218IntegratedPortfolio/issues/new'
 const linkedin = 'https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/'
-const request = new URLSearchParams({
+const messageUrl = newIssue + '?' + new URLSearchParams({
+  title: 'Portfolio message',
+  body: 'Hi Shree,\n\n<!-- Write your message here. This issue is public, so please leave out personal contact information. -->'
+})
+const requestUrl = newIssue + '?' + new URLSearchParams({
   title: 'Portfolio request',
   body: 'Hi Shree, I’d like to request a copy of your portfolio and résumé.\n\nReason for the request (optional):\n\nPlease keep personal contact information out of this public issue.'
 })
-const requestUrl = github + '/IS218IntegratedPortfolio/issues/new?' + request
 const skills = [
   ['▣', 'CSS & HTML'], ['✎', 'Adobe Creative Suite'], ['⚙', 'Solidworks'],
   ['◿', 'Fusion & CAD'], ['❋', 'Figma'], ['⌕', 'UX Design & Research'], ['▤', 'UI Design']
@@ -116,7 +119,7 @@ const skills = [
           </div>
           <div class="landing-socials">
             <a :href="linkedin">LinkedIn <span aria-hidden="true">→</span></a>
-            <a :href="github">GitHub <span aria-hidden="true">→</span></a>
+            <a :href="messageUrl">GitHub <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>

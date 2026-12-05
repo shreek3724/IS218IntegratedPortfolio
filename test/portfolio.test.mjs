@@ -148,8 +148,11 @@ test('landing assets load and contact links use their intended destinations', as
     await picture.evaluate(image => image.decode())
   }
   assert.equal(await page.getByRole('article').getByRole('link').count(), 0)
-  assert.equal(await page.getByRole('link', { name: 'GitHub' }).getAttribute('href'),
-    'https://github.com/shreek3724')
+  const message = new URL(await page.getByRole('link', { name: 'GitHub' }).getAttribute('href'))
+  assert.equal(message.origin, 'https://github.com')
+  assert.equal(message.pathname, '/shreek3724/IS218IntegratedPortfolio/issues/new')
+  assert.equal(message.searchParams.get('title'), 'Portfolio message')
+  assert.match(message.searchParams.get('body'), /Write your message here/)
   assert.equal(await page.getByRole('link', { name: 'LinkedIn' }).getAttribute('href'),
     'https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/')
   const request = new URL(await page.getByRole('link', { name: 'Contact me for my Resume!' }).getAttribute('href'))
