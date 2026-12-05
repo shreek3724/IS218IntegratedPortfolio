@@ -221,6 +221,127 @@ Add one row for every automated test and manual check, including reruns. Record 
 
 | 2026-12-05 02:54 EST | CLI Calculator | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47496333467`. |
 | 2026-12-05 02:54 EST | CLI Calculator | Published case-study navigation and example | GitHub Pages / Chromium | Pass | Clicked the landing image and arrow, verified focus at Try it Out and both example notes, opened the code and tests, and returned to Selected Work. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Production build | Node.js 22 | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Keyboard shortcuts | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Back to Top styling and focus | Chromium | Fail | The shorter hero did not trigger Back to Top at the test’s previous scroll target. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Back to Top mobile and reduced motion | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Tab order and visible focus | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Mobile landing fit and touch | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Landing assets and contact links | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Art Conservator entry and reading order | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Art Conservator mobile and evidence links | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Shared-host game navigation | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Bench & Bolts entry links | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Bench & Bolts mobile, PRs, and demo | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | CLI Calculator entry links | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | CLI Calculator mobile setup | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:34 EST | Peer feedback #13 | Featured game navigation and title clearance | Chromium | Pass | Initial issue #13 implementation. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Production build | Node.js 22 | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Keyboard shortcuts | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Back to Top styling and focus | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Back to Top mobile and reduced motion | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Tab order and visible focus | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Mobile landing fit and touch | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Landing assets and contact links | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Art Conservator entry and reading order | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Art Conservator mobile and evidence links | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Shared-host game navigation | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Bench & Bolts entry links | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Bench & Bolts mobile, PRs, and demo | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | CLI Calculator entry links | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | CLI Calculator mobile setup | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Featured game navigation and title clearance | Chromium | Pass | Issue #13 rerun. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Production build | Node.js 22 | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Keyboard shortcuts | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Back to Top styling and focus | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Back to Top mobile and reduced motion | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Tab order and visible focus | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Mobile landing fit and touch | Chromium | Fail | Decorative orbit extended 3px beyond the phone viewport. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Landing assets and contact links | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Art Conservator entry and reading order | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Art Conservator mobile and evidence links | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Shared-host game navigation | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Bench & Bolts entry links | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Bench & Bolts mobile, PRs, and demo | Chromium | Fail | Mobile width assertion saw a 3px overflow during navigation from the landing page. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | CLI Calculator entry links | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | CLI Calculator mobile setup | Chromium | Pass | Updated Screens first build. |
+| 2026-12-05 15:41 EST | Peer feedback #13 | Featured game navigation and title clearance | Chromium | Fail | Hero overflowed at 390px. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Production build | Node.js 22 | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Keyboard shortcuts | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Back to Top styling and focus | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Back to Top mobile and reduced motion | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Tab order and visible focus | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Mobile landing fit and touch | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Landing assets and contact links | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Art Conservator entry and reading order | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Art Conservator mobile and evidence links | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Shared-host game navigation | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Bench & Bolts entry links | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Bench & Bolts mobile, PRs, and demo | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | CLI Calculator entry links | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | CLI Calculator mobile setup | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Featured game navigation and title clearance | Chromium | Pass | Updated Screens inset correction. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Production build | Node.js 22 | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Keyboard shortcuts | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Back to Top styling and focus | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Back to Top mobile and reduced motion | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Tab order and visible focus | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Mobile landing fit and touch | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Landing assets and contact links | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Art Conservator entry and reading order | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Art Conservator mobile and evidence links | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Shared-host game navigation | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Bench & Bolts entry links | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Bench & Bolts mobile, PRs, and demo | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | CLI Calculator entry links | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | CLI Calculator mobile setup | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Featured game navigation and title clearance | Chromium | Pass | Updated Screens title sizing. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Production build | Node.js 22 | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Keyboard shortcuts | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Back to Top styling and focus | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Back to Top mobile and reduced motion | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Tab order and visible focus | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Mobile landing fit and touch | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Landing assets and contact links | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Art Conservator entry and reading order | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Art Conservator mobile and evidence links | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Shared-host game navigation | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Bench & Bolts entry links | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Bench & Bolts mobile, PRs, and demo | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | CLI Calculator entry links | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | CLI Calculator mobile setup | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Featured game navigation and title clearance | Chromium | Pass | Final artwork crop. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Home accessibility scan at 1298px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Bench & Bolts accessibility scan at 1298px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Home accessibility scan at 390px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:35 EST | Peer feedback #13 | Bench & Bolts accessibility scan at 390px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Home accessibility scan at 1328px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:42 EST | Peer feedback #13 | Home accessibility scan at 390px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Home accessibility scan at 1328px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:43 EST | Peer feedback #13 | Home accessibility scan at 390px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Home accessibility scan at 1328px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Home accessibility scan at 390px | axe-core / Chromium | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Final hero visual review at 1328px | Chromium | Pass | Compared with Updated Screens. Verified heading clearance and artwork placement. |
+| 2026-12-05 15:44 EST | Peer feedback #13 | Final hero visual review at 390px | Chromium | Pass | Compared with Updated Screens. Verified heading clearance and artwork placement. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Production build | Node.js 22 | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Keyboard shortcuts | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Back to Top styling and focus | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Back to Top mobile and reduced motion | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Tab order and visible focus | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Mobile landing fit and touch | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Landing assets and contact links | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Art Conservator entry and reading order | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Art Conservator mobile and evidence links | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Shared-host game navigation | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Bench & Bolts entry links | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Bench & Bolts mobile, PRs, and demo | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | CLI Calculator entry links | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | CLI Calculator mobile setup | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Featured game navigation and title clearance | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Home accessibility scan at 1328px | axe-core / Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Home accessibility scan at 390px | axe-core / Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Final hero visual review at 1328px | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
+| 2026-12-05 15:49 EST | Hero alignment and outlines | Final hero visual review at 390px | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
 
 ## Phase 1
 

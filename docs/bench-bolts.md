@@ -94,8 +94,18 @@ const workflow = [
     <div class="landing-shell">
       <p class="landing-kicker">01 / My Contribution</p>
       <div class="bench-split bench-section-heading">
-        <h2 id="bench-contribution">My Contribution:<br>Set Up &amp; Core Logic</h2>
-        <p><strong>I set up the SvelteKit project and automated checks, then built and tested the core repair workflow, and system logic through SPEC design &amp; AI Consulting for implementation &amp; technical aspects.</strong></p>
+        <div>
+          <h2 id="bench-contribution">My Contribution:<br>Set Up &amp; Core Logic</h2>
+          <div class="bench-prs">
+            <strong>My PRs:</strong>
+            <a class="landing-pill" :href="repo + '/pull/7'">Phase 1 <span aria-hidden="true">→</span></a>
+            <a class="landing-pill" :href="repo + '/pull/9'">Phase 2 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="bench-planning">
+          <p>Done through preliminary SPEC design, and project planning with AI Consulting for implementation &amp; technical aspects. In my code, I set up the SvelteKit project and automated checks, then built and tested the core repair workflow, and system logic</p>
+          <a :href="repo + '/blob/main/BuildSpec.md'">See the SPEC &amp; Planning <span aria-hidden="true">→</span></a>
+        </div>
       </div>
       <div class="bench-contribution-grid">
         <section v-for="contribution in contributions" :key="contribution.title" class="bench-card">
@@ -168,7 +178,7 @@ const workflow = [
           <p>We ensured all regular tests and CI checks ran as usual, and had our peer retest and re-review the design.</p>
         </section>
         <section>
-          <h3>Closed GitHub Issue</h3>
+          <h3>Closed GitHub Issue &amp; Successful Retry</h3>
           <a class="landing-pill" :href="feedback">Issue #20 <span aria-hidden="true">→</span></a>
         </section>
       </div>

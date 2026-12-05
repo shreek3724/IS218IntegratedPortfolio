@@ -5,13 +5,14 @@ landing: true
 
 <script setup>
 import { withBase } from 'vitepress'
-import featured from './assets/landing/featured-projects.png'
+import featured from './assets/art-conservator/gameplay.png'
 import artConservator from './assets/landing/art-conservator.png'
 import benchBolts from './assets/landing/bench-bolts.png'
 import calculator from './assets/landing/cli-calculator.png'
 
 const artConservatorPath = '/art-conservator'
 const benchBoltsPath = '/bench-bolts'
+const artGame = 'https://shreek3724.github.io/IS218IntegratedGame/'
 const projects = [
   {
     title: 'Art Conservator',
@@ -60,13 +61,28 @@ const skills = [
     <p class="landing-kicker">Hello, I’m a creative!</p>
     <h1 id="landing-title" tabindex="-1">Hey, I’m Shree!</h1>
     <p>I’m a designer aspiring to bring focus back to people in our tech-driven world, through intuitive, empathetic, and inclusive design- Integrating AI into workflows, bringing focus to innovation and design</p>
-    <a class="landing-pill" href="#work" target="_self">See my work <span aria-hidden="true">→</span></a>
+    <a class="landing-pill landing-all-projects" href="#work" target="_self">All Projects <span aria-hidden="true">→</span></a>
   </div>
-  <div class="landing-featured">
-    <img :src="featured" width="805" height="600" alt="Art Conservator brings artwork back to life in a cozy game. Bench & Bolts solves a repair workflow problem for a small business.">
-    <a class="landing-featured-art" :href="withBase(artConservatorPath)" aria-label="View featured Art Conservator case study"></a>
-    <a class="landing-featured-bench" :href="withBase(benchBoltsPath)" aria-label="View featured Bench &amp; Bolts case study"></a>
-  </div>
+  <section class="landing-featured" aria-labelledby="featured-art-title">
+    <a class="landing-game-window" :href="withBase(artConservatorPath)" aria-label="View featured Art Conservator case study">
+      <span class="landing-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <img :src="featured" width="976" height="617" alt="Art Conservator gameplay showing the Golden Valley painting and conservation tools.">
+    </a>
+    <svg class="landing-featured-flower" viewBox="0 0 60 60" aria-hidden="true">
+      <circle cx="30" cy="30" r="28" fill="var(--pink)" />
+      <path fill="none" d="M30 30c-10-2-15-10-11-13s10 4 11 13c1-9 7-16 11-13s-1 11-11 13c9-5 17-4 17 0s-8 5-17 0c9 4 15 11 11 14s-10-4-11-14c-1 10-7 17-11 14s2-10 11-14c-9 5-17 4-17 0s8-5 17 0Z" />
+      <circle cx="30" cy="30" r="2.6" fill="var(--pink)" />
+    </svg>
+    <span class="landing-featured-spark" aria-hidden="true"></span>
+    <svg class="landing-featured-arrow" viewBox="0 0 176 84" aria-hidden="true">
+      <path fill="var(--lavender)" d="M4 57 47 7q5-6 7 1l5 23c35-14 78-8 108 14q10 8 2 21l-3 4q-5 7-12 2c-26-18-56-22-87-14l5 20q1 5-4 3L5 65q-6-2-1-8Z" />
+    </svg>
+    <div class="landing-featured-copy">
+      <h2 id="featured-art-title">Art <br>Conservator</h2>
+      <p>Follow notes and hints to mix solutions, and restore paintings just as real conservators and restoration artists do!</p>
+    </div>
+    <a class="landing-pill landing-game-action" :href="artGame" target="_self">Try the Game! <span aria-hidden="true">→</span></a>
+  </section>
 </section>
 
 <section class="landing-shell landing-work" aria-labelledby="work">

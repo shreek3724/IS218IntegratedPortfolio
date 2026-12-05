@@ -50,7 +50,7 @@ test('keyboard shortcuts follow the main navigation and preserve native link act
   assert.equal(page.url(), base + '#contact')
   await keyNavigation(page, 'ArrowLeft', '#about', page.locator('#about'))
 
-  const work = page.getByRole('link', { name: 'See my work' })
+  const work = page.getByRole('link', { name: 'All Projects' })
   await work.focus()
   await page.keyboard.press('ArrowRight')
   assert.equal(page.url(), base + '#about')
@@ -61,15 +61,15 @@ test('Back to Top shares the primary action styling and returns focus on keyboar
   const page = await openPortfolio(t)
   const button = page.getByRole('button', { name: 'Back to Top' })
   assert.equal(await button.count(), 0)
-  const work = page.getByRole('link', { name: 'See my work' })
-  await page.locator('#work').scrollIntoViewIfNeeded()
+  const featuredAction = page.getByRole('link', { name: 'Try the Game!' })
+  await page.evaluate(() => scrollTo(0, 400))
   await button.waitFor()
 
   const style = element => {
     const css = getComputedStyle(element)
     return [css.height, css.padding, css.borderRadius, css.backgroundColor, css.font]
   }
-  assert.deepEqual(await button.evaluate(style), await work.evaluate(style))
+  assert.deepEqual(await button.evaluate(style), await featuredAction.evaluate(style))
   await button.focus()
   await page.keyboard.press('Enter')
   await button.waitFor({ state: 'hidden' })
@@ -134,7 +134,7 @@ test('mobile landing page fits narrow screens and touch opens each section', asy
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
   }
 
-  for (const [label, hash] of [['See my work', 'work'], ['About', 'about'], ['Contact', 'contact']]) {
+  for (const [label, hash] of [['All Projects', 'work'], ['About', 'about'], ['Contact', 'contact']]) {
     await page.getByRole('link', { name: label, exact: true }).tap()
     await page.waitForURL(base + '#' + hash)
     await expectFocus(page, page.locator('#' + hash))
@@ -249,13 +249,12 @@ test('Try it out leaves the portfolio and opens the game on the same GitHub Page
   assert.equal(page.url(), gameUrl)
 })
 
-test('Bench & Bolts image, arrow, and featured preview link to the case study', async t => {
+test('Bench & Bolts image and arrow link to the case study', async t => {
   const page = await openPortfolio(t)
   const project = page.getByRole('article').filter({ has: page.getByRole('heading', { name: 'Bench & Bolts' }) })
   const image = project.getByRole('link', { name: 'View Bench & Bolts case study' })
   const arrow = project.getByRole('link', { name: 'View Bench & Bolts', exact: true })
-  const featured = page.getByRole('link', { name: 'View featured Bench & Bolts case study' })
-  for (const link of [image, arrow, featured]) {
+  for (const link of [image, arrow]) {
     await link.click()
     await page.waitForURL(base + 'bench-bolts')
     await page.getByRole('heading', { level: 1, name: 'Bench & Bolts' }).waitFor()
@@ -283,6 +282,9 @@ test('Bench & Bolts fits mobile and its demo works by keyboard and touch', async
     ['Try it out', 'https://apink634.github.io/is218-bench-bolt/'],
     ['See the code', 'https://github.com/apink634/is218-bench-bolt'],
     ['See the Tests', '/TEST-RESULTS.md'],
+    ['Phase 1', '/pull/7'],
+    ['Phase 2', '/pull/9'],
+    ['See the SPEC & Planning', '/blob/main/BuildSpec.md'],
     ['AuthService.ts', '/src/lib/services/AuthService.ts'],
     ['RequestValidator.ts', '/src/lib/domain/RequestValidator.ts'],
     ['RequestService.ts', '/src/lib/services/RequestService.ts'],
@@ -291,6 +293,7 @@ test('Bench & Bolts fits mobile and its demo works by keyboard and touch', async
     ['Open evidence for unit tests', '/src/lib'],
     ['Issue #20', '/issues/20']
   ]
+  await page.getByRole('heading', { name: 'Closed GitHub Issue & Successful Retry' }).waitFor()
   const demoUrl = expected[0][1]
   await page.route(demoUrl, route => route.fulfill({
     contentType: 'text/html',
@@ -376,4 +379,31 @@ test('CLI Calculator setup is keyboard and touch accessible and fits narrow scre
   await page.waitForURL(caseUrl + '#try-it-out')
   await expectFocus(page, page.locator('#try-it-out'))
   assert.match(await page.locator('.cli-example').innerText(), /Result: 20\.0000/)
+})
+
+test('Art Conservator leads the hero and the introduction clears its artwork', async t => {
+  const page = await openPortfolio(t)
+  for (const width of [1920, 1440, 1298, 1024, 761, 390, 320]) {
+    await page.setViewportSize({ width, height: 900 })
+    const clear = await page.evaluate(() => {
+      const title = document.getElementById('landing-title')
+      const art = document.querySelector('.landing-featured')
+      const range = document.createRange()
+      range.selectNodeContents(title)
+      const text = range.getBoundingClientRect()
+      const artwork = art.getBoundingClientRect()
+      return text.right <= artwork.left || text.bottom <= artwork.top
+    })
+    assert.ok(clear, `Heading overlaps featured art at ${width}px`)
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
+  }
+
+  const game = 'https://shreek3724.github.io/IS218IntegratedGame/'
+  await page.route(game, route => route.fulfill({ contentType: 'text/html', body: '<h1>Art Conservator game</h1>' }))
+  const [request] = await Promise.all([
+    page.waitForRequest(request => request.url() === game && request.isNavigationRequest()),
+    page.getByRole('link', { name: 'Try the Game!' }).click()
+  ])
+  assert.equal(request.resourceType(), 'document')
+  await page.waitForURL(game)
 })
