@@ -1,6 +1,6 @@
 # RevampSpec
 
-**This is the current specification for the IS218 Integrated Portfolio.** The revamped landing page and the Art Conservator and Bench & Bolts case studies are live. The CLI Calculator case study is pending. See the [original build specification](SPEC.md) for the previous design.
+**This is the current specification for the IS218 Integrated Portfolio.** The revamped landing page and all three case studies are live. See the [original build specification](SPEC.md) for the previous design.
 
 ## Design and content
 

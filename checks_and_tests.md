@@ -219,6 +219,9 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:52 EST | CLI Calculator | Desktop visual review | Chromium at 1298px | Pass | Compared with the Final Screens frame, including the approved example and notes. |
 | 2026-12-05 02:52 EST | CLI Calculator | Mobile visual review | Chromium at 390px | Pass | Reviewed the stacked setup, example, and source cards. |
 
+| 2026-12-05 02:54 EST | CLI Calculator | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47496333467`. |
+| 2026-12-05 02:54 EST | CLI Calculator | Published case-study navigation and example | GitHub Pages / Chromium | Pass | Clicked the landing image and arrow, verified focus at Try it Out and both example notes, opened the code and tests, and returned to Selected Work. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
