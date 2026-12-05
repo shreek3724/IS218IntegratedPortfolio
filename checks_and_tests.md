@@ -182,6 +182,9 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:34 EST | Bench & Bolts | Mobile visual review | Chromium at 390px | Pass | Reviewed stacked content, workflow panels, and link placement. |
 | 2026-12-05 02:35 EST | Bench & Bolts | Game demo URL | Public GitHub Pages | Pass | Demo endpoint returned HTTP 200. |
 
+| 2026-12-05 02:37 EST | Bench & Bolts | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47494923016`. |
+| 2026-12-05 02:37 EST | Bench & Bolts | Live case-study navigation and demo | GitHub Pages / Chromium | Pass | Clicked both project images and the arrow, returned through See more projects, and opened the demo with Try it out. The live demo returned HTTP 200. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
