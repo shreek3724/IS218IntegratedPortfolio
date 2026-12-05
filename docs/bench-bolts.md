@@ -68,7 +68,7 @@ const workflow = [
     <p class="landing-kicker">Project 02 / Team Project / Customer Studio Problem Solving</p>
     <div class="bench-split bench-intro-grid">
       <div>
-        <h1 tabindex="-1">Bench Bolt</h1>
+        <h1 tabindex="-1">Bench &amp; Bolts</h1>
         <p class="bench-tagline">A clearer path from<br>repair request to ready.</p>
         <div class="bench-actions">
           <a class="landing-pill bench-demo" :href="demo" target="_self">Try it out <span aria-hidden="true">→</span></a>

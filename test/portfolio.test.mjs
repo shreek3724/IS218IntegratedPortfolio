@@ -258,7 +258,7 @@ test('Bench & Bolts image, arrow, and featured preview link to the case study', 
   for (const link of [image, arrow, featured]) {
     await link.click()
     await page.waitForURL(base + 'bench-bolts')
-    await page.getByRole('heading', { level: 1, name: 'Bench Bolt' }).waitFor()
+    await page.getByRole('heading', { level: 1, name: 'Bench & Bolts' }).waitFor()
     await page.getByRole('link', { name: 'See more projects' }).press('Enter')
     await page.waitForURL(base + '#work')
     await expectFocus(page, page.locator('#work'))

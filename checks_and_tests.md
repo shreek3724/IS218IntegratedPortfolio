@@ -184,6 +184,18 @@ Add one row for every automated test and manual check, including reruns. Record 
 
 | 2026-12-05 02:37 EST | Bench & Bolts | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47494923016`. |
 | 2026-12-05 02:37 EST | Bench & Bolts | Live case-study navigation and demo | GitHub Pages / Chromium | Pass | Clicked both project images and the arrow, returned through See more projects, and opened the demo with Try it out. The live demo returned HTTP 200. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Production build | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Art Conservator landing links and intro reading order | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Art Conservator mobile fit and evidence navigation | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Art Conservator demo navigation on the shared host | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Bench & Bolts landing links and exact case-study title | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
+| 2026-12-05 02:41 EST | Bench & Bolts title | Bench & Bolts mobile fit, evidence focus, and demo activation | Node.js 22 / local Chromium | Pass | Verified after updating the case-study heading. |
 
 ## Phase 1
 
