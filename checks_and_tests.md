@@ -107,6 +107,9 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:12 EST | Art Conservator explore section | Desktop visual review | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
 | 2026-12-05 02:12 EST | Art Conservator explore section | Mobile visual review | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
 
+| 2026-12-05 02:14 EST | Art Conservator | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47492958654`. |
+| 2026-12-05 02:14 EST | Art Conservator | Published case study and navigation | GitHub Pages | Pass | Verified the direct URL, both landing images and the card arrow, return links, and all five evidence destinations in the published HTML. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
