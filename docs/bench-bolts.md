@@ -149,7 +149,7 @@ const workflow = [
         <section class="bench-card">
           <h3>Phase 1 — Browser and accessibility tests.</h3>
           <p>Playwright opened the starter homepage and checked that its heading appeared. Axe scanned the page for accessibility issues.</p>
-          <a class="bench-file" :href="source + '/tests/a11y/pages.spec.ts'" aria-label="Open evidence for browser and accessibility tests">Open evidence <span aria-hidden="true">→</span></a>
+          <a class="bench-file" :href="source + '/tests/a11y/pages.spec.ts'">View browser accessibility test <span aria-hidden="true">→</span></a>
         </section>
         <section class="bench-card">
           <h3>Phase 2 — Unit tests</h3>
@@ -171,7 +171,7 @@ const workflow = [
         </section>
         <section>
           <h3>What Changed</h3>
-          <p>We grouped related information on the employee details page and removed the empty action area for completed repairs, while improving how request information was presented,</p>
+          <p>We grouped related information through a new UI screen I designed for the employee details page and removed the empty action area for completed repairs, while improving how request information was presented.</p>
         </section>
         <section>
           <h3>How We Verified It</h3>

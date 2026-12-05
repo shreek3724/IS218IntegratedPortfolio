@@ -289,7 +289,7 @@ test('Bench & Bolts fits mobile and its demo works by keyboard and touch', async
     ['RequestValidator.ts', '/src/lib/domain/RequestValidator.ts'],
     ['RequestService.ts', '/src/lib/services/RequestService.ts'],
     ['TEST-RESULTS.md', '/TEST-RESULTS.md'],
-    ['Open evidence for browser and accessibility tests', '/tests/a11y/pages.spec.ts'],
+    ['View browser accessibility test', '/tests/a11y/pages.spec.ts'],
     ['Open evidence for unit tests', '/src/lib'],
     ['Issue #20', '/issues/20']
   ]
