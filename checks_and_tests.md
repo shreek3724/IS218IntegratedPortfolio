@@ -343,6 +343,9 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 15:49 EST | Hero alignment and outlines | Final hero visual review at 1328px | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
 | 2026-12-05 15:49 EST | Hero alignment and outlines | Final hero visual review at 390px | Chromium | Pass | Verified with the straight gameplay image and revised outlines. |
 
+| 2026-12-05 15:51 EST | Peer feedback #13 | Production build and deployment | GitHub Actions | Pass | Build and deploy succeeded in run `47567774691`. |
+| 2026-12-05 15:51 EST | Peer feedback #13 | Published hero and contribution links | GitHub Pages / Chromium | Pass | Clicked All Projects, Try the Game!, both PR links, and SPEC & Planning. Verified the Bench & Bolts feedback heading. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
