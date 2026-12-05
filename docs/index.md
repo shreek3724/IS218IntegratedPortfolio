@@ -1,51 +1,125 @@
 ---
-title: About Me
+title: Shree K. · Portfolio
+landing: true
 ---
 
 <script setup>
 import { withBase } from 'vitepress'
-import './.vitepress/theme/home.css'
+import featured from './assets/landing/featured-projects.png'
+import artConservator from './assets/landing/art-conservator.png'
+import benchBolts from './assets/landing/bench-bolts.png'
+import calculator from './assets/landing/cli-calculator.png'
+
+const projects = [
+  {
+    title: 'Art Conservator',
+    description: 'I wanted to build a game that introduces a new field of work, while engaging the mind in a low-stress, cozy environment- inviting learning & arts at the same time.',
+    image: artConservator,
+    alt: 'Golden Valley gameplay shows a painting grid and the tools used to restore it.',
+    style: 'art',
+    href: ''
+  },
+  {
+    title: 'Bench & Bolts',
+    description: 'Bench Bolt helps customers submit and track repair requests, while employees manage repairs and keep statuses up to date.',
+    image: benchBolts,
+    alt: 'The Bench & Bolts dashboard lists repair requests and their statuses.',
+    style: 'bench',
+    href: ''
+  },
+  {
+    title: 'CLI Calculator',
+    description: 'A command-line for basic math functions, to learn OOP principles.',
+    image: calculator,
+    alt: 'An illustrated calculator beside a terminal showing the result of adding 12 and 8.',
+    style: 'calculator',
+    href: ''
+  }
+]
+
+const github = 'https://github.com/shreek3724'
+const linkedin = 'https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/'
+const request = new URLSearchParams({
+  title: 'Portfolio request',
+  body: 'Hi Shree, I’d like to request a copy of your portfolio and résumé.\n\nReason for the request (optional):\n\nPlease keep personal contact information out of this public issue.'
+})
+const requestUrl = github + '/IS218IntegratedPortfolio/issues/new?' + request
+const skills = [
+  ['▣', 'CSS & HTML'], ['✎', 'Adobe Creative Suite'], ['⚙', 'Solidworks'],
+  ['◿', 'Fusion & CAD'], ['❋', 'Figma'], ['⌕', 'UX Design & Research'], ['▤', 'UI Design']
+]
 </script>
 
-<section class="home-hero" aria-labelledby="shree-k">
-  <span class="hero-note hero-note-left" aria-hidden="true">♫</span>
-  <span class="hero-note hero-note-right" aria-hidden="true">♫</span>
-  <p class="home-eyebrow">Hello, I’m</p>
-  <h1 id="shree-k">Shree K<span class="hero-period" aria-hidden="true">.</span></h1>
-  <p class="home-education">
-    <span>HCI Major</span>
-    <span class="education-plus" aria-hidden="true">+</span>
-    <span class="visually-hidden"> and </span>
-    <span>Minor in Industrial Design</span>
-  </p>
-  <div class="hero-wave" aria-hidden="true">
-    <span v-for="(height, index) in [36, 60, 24, 50, 76, 38, 64, 30, 48, 34, 68, 30]" :key="index" :style="{ height: height + '%' }"></span>
+<section class="landing-shell landing-hero" aria-labelledby="landing-title">
+  <div class="landing-intro">
+    <p class="landing-kicker">Hello, I’m a creative!</p>
+    <h1 id="landing-title" tabindex="-1">Hey, I’m Shree!</h1>
+    <p>I’m a designer aspiring to bring focus back to people in our tech-driven world, through intuitive, empathetic, and inclusive design- Integrating AI into workflows, bringing focus to innovation and design</p>
+    <a class="landing-pill" href="#work" target="_self">See my work <span aria-hidden="true">→</span></a>
   </div>
-  <div class="home-links hero-links">
-    <a :href="withBase('/projects')" class="portfolio-action lavender-link">Projects</a>
-    <a :href="withBase('/contact-resume#contact')" class="portfolio-action peach-link" target="_self">Contact</a>
-    <a :href="withBase('/contact-resume#resume')" class="portfolio-action mint-link" target="_self">Resume</a>
+  <img class="landing-featured" :src="featured" width="805" height="600" alt="Art Conservator brings artwork back to life in a cozy game. Bench & Bolts solves a repair workflow problem for a small business.">
+</section>
+
+<section class="landing-shell landing-work" aria-labelledby="work">
+  <p class="landing-kicker">Selected Projects - 2026</p>
+  <div class="landing-work-heading">
+    <h2 id="work" tabindex="-1">Recent &amp;<br>Selected Work</h2>
+    <p>A small selection of work made with care, curiosity, and probably too much coffee.</p>
+  </div>
+  <div class="landing-projects">
+    <article v-for="(project, index) in projects" :key="project.title"
+      class="landing-project" :class="'landing-project-' + project.style">
+      <span class="landing-project-number" aria-hidden="true">0{{ index + 1 }}</span>
+      <img class="landing-project-image" :src="project.image" :alt="project.alt" loading="lazy">
+      <div class="landing-project-copy">
+        <h3>{{ project.title }}</h3>
+        <div class="landing-project-summary">
+          <p>{{ project.description }}</p>
+          <a v-if="project.href" class="landing-arrow" :href="withBase(project.href)" :aria-label="'View ' + project.title">→</a>
+          <span v-else class="landing-arrow" aria-hidden="true">→</span>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
-<section class="home-about" aria-labelledby="about-me">
-  <h2 id="about-me">About Me</h2>
-  <div class="home-card-grid">
-    <section class="home-card">
-      <h3>Who I am &amp; What I Stand For</h3>
-      <p>In a world that is constantly racing to be as technologically advanced as possible, I find we are losing sight of who truly technology is for—people. I want to bring human needs and thinking back to design through empathetic, accessible, and intuitive user experiences.</p>
-    </section>
-    <section class="home-card">
-      <h3>What I Demonstrate</h3>
-      <p>I am an aspiring accessibility and experience designer who has created a variety of products and projects for different audiences, with excitement and needs in mind, driven by my research and user-testing abilities—using AI technology, physical mediums like 3D printing, wiring, and welding, and digital systems of UI design and coding to bring ideas to life.</p>
-    </section>
-    <section class="home-card">
-      <h3>Future Opportunities &amp; Goals</h3>
-      <p>In future opportunities, I look for work that brings together my multidisciplinary nature to create accessible, empathetic, and intuitive digital user experiences—bringing together technology, design, and research for human-centered technological experiences.</p>
-    </section>
-  </div>
-  <div class="home-links about-links">
-    <a :href="withBase('/projects')" class="portfolio-action lavender-link">Projects <span aria-hidden="true">→</span></a>
-    <a :href="withBase('/contact-resume')" class="portfolio-action dark-link">Contact &amp; Resume <span aria-hidden="true">→</span></a>
+<section class="landing-about" aria-labelledby="about">
+  <div class="landing-shell landing-about-inner">
+    <p class="landing-kicker">About Me &amp; Contact</p>
+    <div class="landing-about-grid">
+      <div>
+        <h2 id="about" tabindex="-1">Designing for People</h2>
+        <p class="landing-serif">Join Me &amp; Learn More</p>
+        <p>I'm Shree, an HCI &amp; Industrial Design student &amp; designer aspiring to put people back at the heart of UX through intuitive, empathetic and inclusive design. In a world so focused on technological innovation, I'm focused on the people it is meant for.</p>
+      </div>
+      <aside class="landing-mission" aria-labelledby="mission">
+        <p class="landing-kicker">01 / My Mission</p>
+        <h3 id="mission">Make technology<br>feel more human.</h3>
+        <p>To bring empathy, intuition and inclusion into the way we design for a tech-driven world.</p>
+      </aside>
+    </div>
+    <div class="landing-about-grid landing-details">
+      <div>
+        <p class="landing-kicker">02 / Skills &amp; Technologies</p>
+        <h3>Skills</h3>
+        <ul class="landing-skills">
+          <li v-for="[icon, label] in skills" :key="label"><span aria-hidden="true">{{ icon }}</span>{{ label }}</li>
+        </ul>
+      </div>
+      <section class="landing-contact" aria-labelledby="contact">
+        <p class="landing-kicker">03 / Contact Me</p>
+        <h2 id="contact" tabindex="-1">Let’s connect.</h2>
+        <div class="landing-contact-grid">
+          <div>
+            <p>Have a project in mind, a question,<br class="landing-desktop-break"> or a good idea to share? Say hello.</p>
+            <a class="landing-request" :href="requestUrl">Contact me for my Resume!</a>
+          </div>
+          <div class="landing-socials">
+            <a :href="linkedin">LinkedIn <span aria-hidden="true">→</span></a>
+            <a :href="github">GitHub <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
   </div>
 </section>

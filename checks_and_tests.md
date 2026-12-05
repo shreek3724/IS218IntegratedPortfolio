@@ -20,6 +20,45 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 01:44 EST | Archive baseline | Back to Top mobile fit and reduced motion | Node.js 22, cached Chromium via BROWSER_BIN | Pass | Passed on rerun. |
 
 | 2026-12-05 01:44 EST | Archive baseline | Archive snapshot matches latest old-site commit | Local Git | Pass | All 24 tracked files match `0fa2b45` byte for byte. |
+| 2026-12-05 01:54 EST | Landing page | Production build | Node.js 22 / local Chromium | Pass | Initial landing build succeeded. |
+| 2026-12-05 01:56 EST | Landing page | Production build | Node.js 22 / local Chromium | Pass | Build succeeded after visual refinements. |
+| 2026-12-05 01:56 EST | Landing page | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Section targets received focus. |
+| 2026-12-05 01:56 EST | Landing page | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Fail | Button was 2px taller than the primary action because of its border. |
+| 2026-12-05 01:56 EST | Landing page | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Touch activation and instant scrolling worked. |
+| 2026-12-05 01:56 EST | Landing page | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Skip link, header, and contact controls passed. |
+| 2026-12-05 01:56 EST | Landing page | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | No overflow at 390px and 320px. |
+| 2026-12-05 01:56 EST | Landing page | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Artwork loaded and URLs matched. |
+| 2026-12-05 01:57 EST | Landing page | Production build | Node.js 22 | Pass | Built all pages. |
+| 2026-12-05 01:57 EST | Landing page | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:57 EST | Landing page | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:57 EST | Landing page | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:57 EST | Landing page | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:57 EST | Landing page | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:57 EST | Landing page | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:58 EST | Landing page | Production build | Node.js 22 | Pass | Built all pages. |
+| 2026-12-05 01:58 EST | Landing page | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Fail | Focus shifted away from the primary link between keyboard actions. |
+| 2026-12-05 01:58 EST | Landing page | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:58 EST | Landing page | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:58 EST | Landing page | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:58 EST | Landing page | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:58 EST | Landing page | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Passed on rerun. |
+| 2026-12-05 01:59 EST | Landing page | Production build | Node.js 22 | Pass | Built all pages after the keyboard focus fix. |
+| 2026-12-05 01:59 EST | Landing page | Keyboard shortcuts and native navigation | Local Chromium | Pass | Regression rerun 1. |
+| 2026-12-05 01:59 EST | Landing page | Back to Top styling and keyboard focus | Local Chromium | Pass | Regression rerun 1. |
+| 2026-12-05 01:59 EST | Landing page | Back to Top mobile fit and reduced motion | Local Chromium | Pass | Regression rerun 1. |
+| 2026-12-05 01:59 EST | Landing page | Tab order and visible focus | Local Chromium | Pass | Regression rerun 1. |
+| 2026-12-05 01:59 EST | Landing page | Mobile viewport fit and touch navigation | Local Chromium | Pass | Regression rerun 1. |
+| 2026-12-05 01:59 EST | Landing page | Assets and contact destinations | Local Chromium | Pass | Regression rerun 1. |
+| 2026-12-05 01:59 EST | Landing page | Keyboard shortcuts and native navigation | Local Chromium | Pass | Regression rerun 2. |
+| 2026-12-05 01:59 EST | Landing page | Back to Top styling and keyboard focus | Local Chromium | Pass | Regression rerun 2. |
+| 2026-12-05 01:59 EST | Landing page | Back to Top mobile fit and reduced motion | Local Chromium | Pass | Regression rerun 2. |
+| 2026-12-05 01:59 EST | Landing page | Tab order and visible focus | Local Chromium | Pass | Regression rerun 2. |
+| 2026-12-05 01:59 EST | Landing page | Mobile viewport fit and touch navigation | Local Chromium | Pass | Regression rerun 2. |
+| 2026-12-05 01:59 EST | Landing page | Assets and contact destinations | Local Chromium | Pass | Regression rerun 2. |
+| 2026-12-05 01:59 EST | Landing page | Desktop axe-core scan | Local Chromium at 1298px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 01:59 EST | Landing page | Mobile axe-core scan | Local Chromium at 390px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 01:59 EST | Landing page | Desktop visual review | Local Chromium at 1298px | Pass | Compared with the supplied frame. Browser typography and small decorative icons differ. |
+| 2026-12-05 01:59 EST | Landing page | Mobile visual review | Local Chromium at 390px | Pass | Reviewed single-column cards, text wrapping, and stacked contact links. |
 
 ## Phase 1
 

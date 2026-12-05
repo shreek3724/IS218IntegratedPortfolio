@@ -42,34 +42,34 @@ test('keyboard shortcuts follow the main navigation and preserve native link act
   await page.keyboard.press('ArrowLeft')
   assert.equal(page.url(), base)
 
-  await keyNavigation(page, 'Enter', 'projects', page.locator('h1'))
-  await keyNavigation(page, 'ArrowRight', 'contact-resume#contact', page.locator('#contact'))
-  await keyNavigation(page, 'Enter', 'contact-resume#resume', page.locator('#resume'))
+  await keyNavigation(page, 'Enter', '#work', page.locator('#work'))
+  await keyNavigation(page, 'ArrowRight', '#about', page.locator('#about'))
+  await keyNavigation(page, 'Enter', '#contact', page.locator('#contact'))
   await page.keyboard.press('ArrowRight')
   await page.keyboard.press('Enter')
-  assert.equal(page.url(), base + 'contact-resume#resume')
-  await keyNavigation(page, 'ArrowLeft', 'contact-resume#contact', page.locator('#contact'))
+  assert.equal(page.url(), base + '#contact')
+  await keyNavigation(page, 'ArrowLeft', '#about', page.locator('#about'))
 
-  const home = page.getByRole('link', { name: 'About Me' })
-  await home.focus()
+  const work = page.getByRole('link', { name: 'See my work' })
+  await work.focus()
   await page.keyboard.press('ArrowRight')
-  assert.equal(page.url(), base + 'contact-resume#contact')
-  await Promise.all([page.waitForURL(base), page.keyboard.press('Enter')])
+  assert.equal(page.url(), base + '#about')
+  await keyNavigation(page, 'Enter', '#work', page.locator('#work'))
 })
 
-test('Back to Top shares the Projects styling and returns focus on keyboard activation', async t => {
+test('Back to Top shares the primary action styling and returns focus on keyboard activation', async t => {
   const page = await openPortfolio(t)
   const button = page.getByRole('button', { name: 'Back to Top' })
   assert.equal(await button.count(), 0)
-  const projects = page.locator('.about-links').getByRole('link', { name: 'Projects' })
-  await projects.scrollIntoViewIfNeeded()
+  const work = page.getByRole('link', { name: 'See my work' })
+  await page.locator('#work').scrollIntoViewIfNeeded()
   await button.waitFor()
 
   const style = element => {
     const css = getComputedStyle(element)
     return [css.height, css.padding, css.borderRadius, css.backgroundColor, css.font]
   }
-  assert.deepEqual(await button.evaluate(style), await projects.evaluate(style))
+  assert.deepEqual(await button.evaluate(style), await work.evaluate(style))
   await button.focus()
   await page.keyboard.press('Enter')
   await button.waitFor({ state: 'hidden' })
@@ -96,4 +96,65 @@ test('Back to Top fits the mobile viewport and honors reduced motion', async t =
   assert.equal(await page.evaluate(() => scrollY), 0)
   assert.equal(await page.evaluate(() => window.backToTopBehavior), 'instant')
   await button.waitFor({ state: 'hidden' })
+})
+
+
+test('Tab and Shift+Tab reach the skip link, navigation, and contact links with visible focus', async t => {
+  const page = await openPortfolio(t, { viewport: { width: 1298, height: 900 } })
+  const skip = page.getByRole('link', { name: 'Skip to content' })
+  await page.keyboard.press('Tab')
+  await expectFocus(page, skip)
+  await skip.press('Enter')
+  await expectFocus(page, page.locator('main'))
+
+  const wordmark = page.getByRole('link', { name: 'Shree K.' })
+  await wordmark.focus()
+  for (const name of ['Work', 'About', 'Contact']) {
+    await page.keyboard.press('Tab')
+    const link = page.getByRole('link', { name, exact: true })
+    await expectFocus(page, link)
+    assert.equal(await link.evaluate(node => node.matches(':focus-visible')), true)
+  }
+  await page.keyboard.press('Shift+Tab')
+  await expectFocus(page, page.getByRole('link', { name: 'About', exact: true }))
+  await page.keyboard.press('Tab')
+  await keyNavigation(page, 'Enter', '#contact', page.locator('#contact'))
+  for (const name of ['Contact me for my Resume!', 'LinkedIn', 'GitHub']) {
+    await page.keyboard.press('Tab')
+    const link = page.getByRole('link', { name, exact: true })
+    await expectFocus(page, link)
+    assert.equal(await link.evaluate(node => node.matches(':focus-visible')), true)
+  }
+})
+
+test('mobile landing page fits narrow screens and touch opens each section', async t => {
+  const page = await openPortfolio(t, { ...devices['iPhone 13'] })
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 844 })
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
+  }
+
+  for (const [label, hash] of [['See my work', 'work'], ['About', 'about'], ['Contact', 'contact']]) {
+    await page.getByRole('link', { name: label, exact: true }).tap()
+    await page.waitForURL(base + '#' + hash)
+    await expectFocus(page, page.locator('#' + hash))
+  }
+})
+
+test('landing assets load and contact links use their intended destinations', async t => {
+  const page = await openPortfolio(t)
+  for (const picture of await page.locator('.landing img').all()) {
+    await picture.scrollIntoViewIfNeeded()
+    await picture.evaluate(image => image.decode())
+  }
+  assert.equal(await page.getByRole('article').getByRole('link').count(), 0)
+  assert.equal(await page.getByRole('link', { name: 'GitHub' }).getAttribute('href'),
+    'https://github.com/shreek3724')
+  assert.equal(await page.getByRole('link', { name: 'LinkedIn' }).getAttribute('href'),
+    'https://www.linkedin.com/in/shreejitha-kanduri-36054b28a/')
+  const request = new URL(await page.getByRole('link', { name: 'Contact me for my Resume!' }).getAttribute('href'))
+  assert.equal(request.origin, 'https://github.com')
+  assert.equal(request.pathname, '/shreek3724/IS218IntegratedPortfolio/issues/new')
+  assert.equal(request.searchParams.get('title'), 'Portfolio request')
+  assert.match(request.searchParams.get('body'), /request a copy of your portfolio and résumé/)
 })
