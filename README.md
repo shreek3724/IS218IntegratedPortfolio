@@ -21,6 +21,14 @@ My reviewer tried to advance using the keyboard and asked for a way to get back 
 
 The [test log](checks_and_tests.md) records the original portfolio checks and current landing-page results. To run the current Playwright suite, use `npx playwright install chromium`, `npm run build`, and `npm test`. The tests start their own local preview.
 
+### Second Peer Review — Post-Redesign
+
+See [GitHub issue #13](https://github.com/shreek3724/IS218IntegratedPortfolio/issues/13) for the peer feedback and my response.
+
+My reviewer felt all three projects had equal weight and suggested leading with Art Conservator because it was my original solo project and fit my creative designer intro. I featured it in the homepage hero with a gameplay preview, a case study link, and a **Try the Game!** button. I also updated the links to my pull requests on the Bench & Bolts page. When my reviewer revisited the homepage, they were happy with the new emphasis on Art Conservator in the hero.
+
+All 14 browser tests passed, desktop and mobile accessibility scans found no WCAG A/AA violations, and the hero links worked on the live site. The results are recorded in the [test log](checks_and_tests.md). My next step is to submit the completed portfolio and make any minor improvements as needed.
+
 ## Update the landing page
 
 Edit landing-page text, project cards, and contact destinations in [docs/index.md](docs/index.md). To activate a project arrow, set its `href` to a route such as `/art-conservator`. VitePress adds the repository base path. Store replacement artwork in [docs/assets/landing](docs/assets/landing) and update the matching image import and alternative text. For spacing, colors, typography, and mobile layout, edit [landing.css](docs/.vitepress/theme/landing.css). The navigation and keyboard behavior are in [LandingLayout.vue](docs/.vitepress/theme/LandingLayout.vue).
