@@ -60,6 +60,9 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 01:59 EST | Landing page | Desktop visual review | Local Chromium at 1298px | Pass | Compared with the supplied frame. Browser typography and small decorative icons differ. |
 | 2026-12-05 01:59 EST | Landing page | Mobile visual review | Local Chromium at 390px | Pass | Reviewed single-column cards, text wrapping, and stacked contact links. |
 
+| 2026-12-05 02:01 EST | Landing page | Production build and deployment | GitHub Actions | Pass | Build and deploy jobs both succeeded in run `47491793402`. |
+| 2026-12-05 02:01 EST | Landing page | Published homepage and link targets | GitHub Pages | Pass | Existing URL served the new homepage with the expected section anchors, GitHub profile, LinkedIn profile, and prefilled issue URL. |
+
 ## Phase 1
 
 | Date | Check | Environment | Result |
