@@ -70,6 +70,42 @@ Add one row for every automated test and manual check, including reruns. Record 
 | 2026-12-05 02:03 EST | GitHub contact update | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Passed. |
 | 2026-12-05 02:03 EST | GitHub contact update | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Checked the prefilled GitHub message and separate résumé request destinations. |
 | 2026-12-05 02:04 EST | GitHub contact update | Deployment and published issue links | GitHub Pages | Pass | Run `47492113858` succeeded. The published message and résumé links contain their respective prefilled titles and bodies. |
+| 2026-12-05 02:09 EST | Art Conservator | Initial production build | Node.js 22 | Pass | Landing page and case-study route generated. |
+| 2026-12-05 02:10 EST | Art Conservator | Production rebuild | Node.js 22 | Pass | Built after linking the featured image. |
+| 2026-12-05 02:10 EST | Art Conservator | Final production build | Node.js 22 | Pass | Verified deployable output after the last link edit. |
+| 2026-12-05 02:10 EST | Art Conservator | Keyboard shortcuts and native navigation | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Back to Top styling and keyboard focus | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Back to Top mobile fit and reduced motion | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Tab order and visible focus | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Mobile viewport fit and touch navigation | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Assets and contact destinations | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Art Conservator landing links and return navigation | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Art Conservator mobile fit, loaded artwork, and evidence link focus | Local Chromium | Pass | Initial browser run. |
+| 2026-12-05 02:10 EST | Art Conservator | Keyboard shortcuts and native navigation | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Back to Top styling and keyboard focus | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Back to Top mobile fit and reduced motion | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Tab order and visible focus | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Mobile viewport fit and touch navigation | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Assets and contact destinations | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Art Conservator landing links and return navigation | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Art Conservator mobile fit, loaded artwork, and evidence link focus | Local Chromium | Pass | Browser rerun with both images linked. |
+| 2026-12-05 02:10 EST | Art Conservator | Desktop accessibility scan | axe-core / Chromium at 1298px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 02:10 EST | Art Conservator | Mobile accessibility scan | axe-core / Chromium at 390px | Pass | No WCAG 2.0 or 2.1 A/AA violations reported. |
+| 2026-12-05 02:10 EST | Art Conservator | Desktop visual review | Local Chromium at 1298px | Pass | Compared against the Final Screens export. Browser typography and wrapping differ. |
+| 2026-12-05 02:10 EST | Art Conservator | Mobile visual review | Local Chromium at 390px | Pass | Reviewed single-column overview, gameplay cards, and feedback. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Production build | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Keyboard shortcuts and native navigation | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Back to Top styling and keyboard focus | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Back to Top mobile fit and reduced motion | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Tab order and visible focus | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Mobile viewport fit and touch navigation | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Assets and contact destinations | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Art Conservator landing links and return navigation | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Art Conservator mobile fit, evidence links, and See more projects | Node.js 22 / local Chromium | Pass | See more projects returned keyboard focus to Selected Work. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Desktop axe-core scan at 1298px | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Mobile axe-core scan at 390px | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Desktop visual review | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
+| 2026-12-05 02:12 EST | Art Conservator explore section | Mobile visual review | Node.js 22 / local Chromium | Pass | Verified after adding the return-to-projects section. |
 
 ## Phase 1
 

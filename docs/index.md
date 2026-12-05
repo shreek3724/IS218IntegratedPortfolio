@@ -10,6 +10,7 @@ import artConservator from './assets/landing/art-conservator.png'
 import benchBolts from './assets/landing/bench-bolts.png'
 import calculator from './assets/landing/cli-calculator.png'
 
+const artConservatorPath = '/art-conservator'
 const projects = [
   {
     title: 'Art Conservator',
@@ -17,7 +18,7 @@ const projects = [
     image: artConservator,
     alt: 'Golden Valley gameplay shows a painting grid and the tools used to restore it.',
     style: 'art',
-    href: ''
+    href: artConservatorPath
   },
   {
     title: 'Bench & Bolts',
@@ -60,7 +61,10 @@ const skills = [
     <p>I’m a designer aspiring to bring focus back to people in our tech-driven world, through intuitive, empathetic, and inclusive design- Integrating AI into workflows, bringing focus to innovation and design</p>
     <a class="landing-pill" href="#work" target="_self">See my work <span aria-hidden="true">→</span></a>
   </div>
-  <img class="landing-featured" :src="featured" width="805" height="600" alt="Art Conservator brings artwork back to life in a cozy game. Bench & Bolts solves a repair workflow problem for a small business.">
+  <div class="landing-featured">
+    <img :src="featured" width="805" height="600" alt="Art Conservator brings artwork back to life in a cozy game. Bench & Bolts solves a repair workflow problem for a small business.">
+    <a class="landing-featured-art" :href="withBase(artConservatorPath)" aria-label="View featured Art Conservator case study"></a>
+  </div>
 </section>
 
 <section class="landing-shell landing-work" aria-labelledby="work">
@@ -73,7 +77,11 @@ const skills = [
     <article v-for="(project, index) in projects" :key="project.title"
       class="landing-project" :class="'landing-project-' + project.style">
       <span class="landing-project-number" aria-hidden="true">0{{ index + 1 }}</span>
-      <img class="landing-project-image" :src="project.image" :alt="project.alt" loading="lazy">
+      <component :is="project.href ? 'a' : 'div'" class="landing-project-image"
+        :href="project.href ? withBase(project.href) : undefined"
+        :aria-label="project.href ? 'View ' + project.title + ' case study' : undefined">
+        <img :src="project.image" :alt="project.alt" loading="lazy">
+      </component>
       <div class="landing-project-copy">
         <h3>{{ project.title }}</h3>
         <div class="landing-project-summary">

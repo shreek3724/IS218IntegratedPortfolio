@@ -101,7 +101,15 @@
 
 .landing-pill span { font-size: 1.35em; }
 .landing-pill:hover { background: #bcb0e3; }
-.landing-featured { width: 104%; max-width: 104%; }
+.landing-featured { position: relative; width: 104%; max-width: 104%; }
+
+.landing-featured-art {
+  position: absolute;
+  inset: 5% auto auto 4%;
+  width: 53%;
+  height: 50%;
+  border-radius: .8rem;
+}
 
 .landing-work .landing-kicker { letter-spacing: .13em; }
 

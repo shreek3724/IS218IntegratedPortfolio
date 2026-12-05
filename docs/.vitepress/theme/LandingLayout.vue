@@ -1,6 +1,6 @@
 <script setup>
 import { onMounted, onUnmounted, ref } from 'vue'
-import { withBase } from 'vitepress'
+import { useData, withBase } from 'vitepress'
 
 const sections = [
   { label: 'Work', id: 'work' },
@@ -8,6 +8,7 @@ const sections = [
   { label: 'Contact', id: 'contact' }
 ]
 const showBackToTop = ref(false)
+const { frontmatter } = useData()
 
 function onScroll() {
   showBackToTop.value = window.scrollY >= 240
@@ -42,6 +43,7 @@ function followSectionLink(event) {
 }
 
 function navigateWithKeys(event) {
+  if (!frontmatter.value.landing) return
   const direction = { Enter: 1, ArrowRight: 1, ArrowLeft: -1 }[event.key]
   if (!direction || event.defaultPrevented || event.repeat || event.isComposing ||
       event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
@@ -58,7 +60,7 @@ function navigateWithKeys(event) {
 
 function backToTop() {
   history.replaceState(history.state, '', window.location.pathname + window.location.search)
-  document.getElementById('landing-title')?.focus({ preventScroll: true })
+  document.querySelector('#main h1')?.focus({ preventScroll: true })
   window.scrollTo({
     top: 0,
     behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
@@ -86,7 +88,8 @@ onUnmounted(() => {
     <header class="landing-shell landing-header">
       <a class="landing-wordmark" :href="withBase('/')">Shree K.</a>
       <nav aria-label="Main navigation">
-        <a v-for="section in sections" :key="section.id" :href="'#' + section.id" target="_self">
+        <a v-for="section in sections" :key="section.id"
+          :href="(frontmatter.landing ? '' : withBase('/')) + '#' + section.id" target="_self">
           {{ section.label }}
         </a>
       </nav>

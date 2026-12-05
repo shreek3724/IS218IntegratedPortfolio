@@ -1,0 +1,176 @@
+.art-study {
+  --art-pink: #f6bacf;
+  --art-green: #e0fddc;
+  --art-feedback: #ffdfeb;
+  --art-panel-radius: 1.25rem;
+}
+
+.art-study .landing-kicker,
+.art-feedback h3,
+.art-feedback-label {
+  text-transform: uppercase;
+}
+
+.art-intro { padding-top: 1.75rem; }
+
+.art-preview {
+  margin: 1.65rem 0 clamp(1.65rem, 4vw, 3.25rem);
+  padding: 1rem clamp(1rem, 1.8vw, 1.6rem) 1.4rem;
+  border: var(--edge);
+  border-radius: var(--art-panel-radius);
+  background: var(--art-pink);
+}
+
+.art-preview img {
+  margin: 1rem auto 0;
+  width: 86%;
+  border-radius: .8rem;
+}
+
+.art-study h1 {
+  font-size: clamp(3rem, 7.45vw, 7rem);
+  white-space: normal;
+  margin-bottom: 1.4rem;
+}
+
+.art-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .85rem;
+}
+
+.art-study .landing-pill { border: var(--edge); }
+.art-actions .landing-pill { min-width: 13.5rem; }
+.art-study .art-dark { background: var(--ink); color: var(--paper); }
+.art-study .art-yellow { background: var(--yellow); }
+.art-study .art-small-action { padding: .55rem 1.3rem; }
+
+.art-intro-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  margin-top: 1.45rem;
+  font-size: clamp(1rem, 1.44vw, 1.3rem);
+}
+
+.art-intro-grid h2 {
+  font-size: clamp(1.55rem, 2.4vw, 2.25rem);
+  font-weight: 450;
+  line-height: 1.18;
+  letter-spacing: -.035em;
+}
+
+.art-intro-grid p { margin-top: 1.15rem; }
+.art-intro-grid .landing-pill { margin-top: 1rem; }
+
+.art-build { padding-block: clamp(2.75rem, 4vw, 4rem); }
+
+.art-build > h2, .art-feedback h2 {
+  font-size: clamp(2.65rem, 5.2vw, 5rem);
+  margin: .35em 0 .65em;
+}
+
+.art-steps, .art-stack-grid, .art-feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.65rem);
+}
+
+.art-step {
+  margin: 0;
+  padding: clamp(.85rem, 1.4vw, 1.3rem);
+  background: var(--art-pink);
+  border: var(--edge);
+  border-radius: var(--art-panel-radius);
+}
+
+.art-step:nth-child(2) { background: var(--lavender); }
+.art-step:nth-child(3) { background: var(--yellow); }
+.art-step img { width: 100%; border-radius: .7rem; }
+
+.art-step figcaption {
+  font-weight: 650;
+  font-size: clamp(1.35rem, 2.2vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  padding: clamp(.85rem, 2.35vw, 2rem) .3rem .75rem;
+}
+
+.art-stack, .art-feedback-grid {
+  border: var(--edge);
+  border-radius: var(--art-panel-radius);
+  padding: clamp(1rem, 1.8vw, 1.6rem);
+}
+
+.art-stack {
+  margin-top: clamp(1.5rem, 2.6vw, 2.5rem);
+  background: var(--art-green);
+}
+
+.art-stack h3 {
+  font: 600 clamp(1rem, 1.55vw, 1.3rem)/1.25 var(--mono);
+  margin-block: 1.35rem .85rem;
+}
+
+.art-stack-grid p + p { margin-top: 1rem; }
+.art-study ul { margin: 0; padding-left: 1.35rem; line-height: 1.55; }
+.art-study li + li { margin-top: .18rem; }
+.art-study code { overflow-wrap: anywhere; }
+
+.art-feedback {
+  padding-block: clamp(2.5rem, 4.4vw, 4.5rem) clamp(3rem, 12.5vw, 10.5rem);
+  border-block: var(--edge);
+  background: var(--art-feedback);
+}
+
+.art-feedback-grid {
+  grid-template-columns: 1fr 1.1fr .72fr;
+  background: var(--paper);
+  gap: clamp(1rem, 2.8vw, 2.5rem);
+}
+
+.art-feedback h3 {
+  font: 500 .9rem/1.2 var(--mono);
+  min-height: 2.65rem;
+  padding-bottom: .55rem;
+  margin-bottom: 1.3rem;
+  border-bottom: 1px solid;
+}
+
+.art-feedback .art-feedback-label {
+  font: 500 .9rem/1.25 var(--mono);
+  margin-bottom: .85rem;
+}
+
+.art-feedback-grid .landing-pill { margin-bottom: .65rem; }
+
+.art-explore { background: var(--lavender); }
+
+.art-explore-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
+  align-items: center;
+  gap: 1.5rem;
+  padding-block: clamp(2.5rem, 4vw, 4rem);
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
+}
+
+.art-explore h2 {
+  margin-block: .4em .45em;
+  font: 700 clamp(2.2rem, 4.2vw, 4.15rem)/1.03 Georgia, serif;
+  letter-spacing: -.045em;
+}
+
+.art-explore .landing-pill { background: var(--paper); }
+
+@media (max-width: 760px) {
+  .art-intro-grid, .art-steps, .art-stack-grid, .art-feedback-grid, .art-explore-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .art-preview { padding: .9rem; }
+  .art-preview img { width: 100%; }
+  .art-actions .landing-pill { min-width: 0; padding-inline: 1.15rem; }
+  .art-feedback h3 { min-height: 0; margin-bottom: .85rem; }
+  .art-feedback-grid { gap: 1.55rem; }
+}

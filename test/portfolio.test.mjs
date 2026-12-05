@@ -147,7 +147,7 @@ test('landing assets load and contact links use their intended destinations', as
     await picture.scrollIntoViewIfNeeded()
     await picture.evaluate(image => image.decode())
   }
-  assert.equal(await page.getByRole('article').getByRole('link').count(), 0)
+  assert.equal(await page.getByRole('article').getByRole('link').count(), 2)
   const message = new URL(await page.getByRole('link', { name: 'GitHub' }).getAttribute('href'))
   assert.equal(message.origin, 'https://github.com')
   assert.equal(message.pathname, '/shreek3724/IS218IntegratedPortfolio/issues/new')
@@ -160,4 +160,59 @@ test('landing assets load and contact links use their intended destinations', as
   assert.equal(request.pathname, '/shreek3724/IS218IntegratedPortfolio/issues/new')
   assert.equal(request.searchParams.get('title'), 'Portfolio request')
   assert.match(request.searchParams.get('body'), /request a copy of your portfolio and résumé/)
+})
+
+
+test('Art Conservator landing image and arrow open the case study', async t => {
+  const page = await openPortfolio(t)
+  const project = page.getByRole('article').filter({ has: page.getByRole('heading', { name: 'Art Conservator' }) })
+  const imageLink = project.getByRole('link', { name: 'View Art Conservator case study' })
+  const arrow = project.getByRole('link', { name: 'View Art Conservator', exact: true })
+  assert.equal(await imageLink.getAttribute('href'), '/IS218IntegratedPortfolio/art-conservator')
+  assert.equal(await arrow.getAttribute('href'), await imageLink.getAttribute('href'))
+  await imageLink.press('Enter')
+  await page.waitForURL(base + 'art-conservator')
+  await page.getByRole('heading', { level: 1, name: 'Art Conservator' }).waitFor()
+  await page.getByRole('link', { name: 'Work', exact: true }).click()
+  await page.waitForURL(base + '#work')
+  await expectFocus(page, page.locator('#work'))
+  await page.getByRole('link', { name: 'View featured Art Conservator case study' }).click()
+  await page.waitForURL(base + 'art-conservator')
+})
+
+test('Art Conservator fits narrow screens and its evidence links are keyboard reachable', async t => {
+  const page = await openPortfolio(t, { ...devices['iPhone 13'] })
+  const image = page.getByRole('link', { name: 'View Art Conservator case study' })
+  await image.tap()
+  await page.waitForURL(base + 'art-conservator')
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 844 })
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
+  }
+  for (const image of await page.locator('.art-study img').all()) {
+    await image.scrollIntoViewIfNeeded()
+    await image.evaluate(element => element.decode())
+  }
+
+  const destinations = [
+    ['Try it out', 'https://shreek3724.github.io/IS218IntegratedGame/'],
+    ['See the code', 'https://github.com/shreek3724/IS218IntegratedGame'],
+    ['See the Tests', 'https://github.com/shreek3724/IS218IntegratedGame/blob/main/TEST-RESULTS.md'],
+    ['See the Spec', 'https://github.com/shreek3724/IS218IntegratedGame/blob/main/SPECV4-Submission.md'],
+    ['Closed issue #7', 'https://github.com/shreek3724/IS218IntegratedGame/issues/7']
+  ]
+  await page.getByRole('link', { name: 'Contact', exact: true }).focus()
+  for (const [name, href] of destinations) {
+    await page.keyboard.press('Tab')
+    const link = page.getByRole('link', { name })
+    await expectFocus(page, link)
+    assert.equal(await link.evaluate(node => node.matches(':focus-visible')), true)
+    assert.equal(await link.getAttribute('href'), href)
+  }
+  await page.keyboard.press('Tab')
+  const moreProjects = page.getByRole('link', { name: 'See more projects' })
+  await expectFocus(page, moreProjects)
+  await page.keyboard.press('Enter')
+  await page.waitForURL(base + '#work')
+  await expectFocus(page, page.locator('#work'))
 })

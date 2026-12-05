@@ -24,3 +24,7 @@ The [test log](checks_and_tests.md) records the original portfolio checks and cu
 ## Update the landing page
 
 Edit landing-page text, project cards, and contact destinations in [docs/index.md](docs/index.md). To activate a project arrow, set its `href` to a route such as `/art-conservator`. VitePress adds the repository base path. Store replacement artwork in [docs/assets/landing](docs/assets/landing) and update the matching image import and alternative text. For spacing, colors, typography, and mobile layout, edit [landing.css](docs/.vitepress/theme/landing.css). The navigation and keyboard behavior are in [LandingLayout.vue](docs/.vitepress/theme/LandingLayout.vue).
+
+## Update Art Conservator
+
+Edit case-study text, link destinations, and image references in [docs/art-conservator.md](docs/art-conservator.md). Store replacement screenshots in [docs/assets/art-conservator](docs/assets/art-conservator) and edit the layout in [art-conservator.css](docs/.vitepress/theme/art-conservator.css).
