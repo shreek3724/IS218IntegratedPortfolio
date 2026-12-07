@@ -103,7 +103,7 @@ const workflow = [
           </div>
         </div>
         <div class="bench-planning">
-          <p>Done through preliminary SPEC design, and project planning with AI Consulting for implementation &amp; technical aspects. In my code, I set up the SvelteKit project and automated checks, then built and tested the core repair workflow, and system logic</p>
+          <p>Done through preliminary SPEC design, and project planning with AI Consulting for implementation &amp; technical aspects. In my code, I set up the SvelteKit project and automated checks, then built and tested the core repair workflow, and system logic. I also designed the UI in Figma, and my team incorporated the design into the SPEC, implemented it, and pushed the code.</p>
           <a :href="repo + '/blob/main/BuildSpec.md'">See the SPEC &amp; Planning <span aria-hidden="true">→</span></a>
         </div>
       </div>
